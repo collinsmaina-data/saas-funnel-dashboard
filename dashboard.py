@@ -4,6 +4,7 @@ Run: streamlit run dashboard.py
 Needs saas_funnel_data.csv in the same folder.
 """
 
+import io
 import os
 
 import pandas as pd
@@ -14,12 +15,25 @@ import plotly.graph_objects as go
 # Set the page title and use the full browser width
 st.set_page_config(page_title="SaaS Funnel Dashboard", layout="wide")
 
+# The columns the dashboard needs, and the stage names it understands
+REQUIRED = ["lead_id", "created_date", "lead_source", "company_size", "sales_rep",
+            "current_stage", "mql_date", "demo_booked_date", "days_mql_to_demo_booked",
+            "demo_completed_date", "trial_start_date", "closed_date", "deal_value"]
+EXPECTED_STAGES = ["Lead", "MQL", "Demo Booked", "Demo Completed",
+                   "Closed Won", "Closed Lost", "Churned"]
 
-# Load the CSV and cache it so filter changes don't re-read the file
+
+# Read the CSV (from a file path or from uploaded bytes) and cache the result
 @st.cache_data
-def load_data(path, modified):
-    # Read the raw file
-    df = pd.read_csv(path)
+def read_csv(source, modified):
+    if isinstance(source, bytes):
+        return pd.read_csv(io.BytesIO(source))
+    return pd.read_csv(source)
+
+
+# Clean the raw table: dates, the "won" flag and a month column
+def prepare(raw):
+    df = raw.copy()
 
     # Convert every date column to datetime (blanks become NaT)
     date_cols = ["created_date", "mql_date", "demo_booked_date",
@@ -35,9 +49,39 @@ def load_data(path, modified):
     return df
 
 
-# Pass the file's last-modified time so a new CSV automatically refreshes the cache
+# ── Data source ──
+# Let the user upload a new CSV; otherwise use the default file
 CSV_PATH = "saas_funnel_data.csv"
-df = load_data(CSV_PATH, os.path.getmtime(CSV_PATH))
+st.sidebar.header("Data")
+uploaded = st.sidebar.file_uploader("Upload a new CSV (optional)", type="csv")
+
+if uploaded is not None:
+    raw = read_csv(uploaded.getvalue(), 0)
+    st.sidebar.caption("Using your uploaded file.")
+else:
+    # Pass the file's last-modified time so a replaced CSV refreshes the cache
+    raw = read_csv(CSV_PATH, os.path.getmtime(CSV_PATH))
+    st.sidebar.caption(f"Using {CSV_PATH}.")
+
+# Stop with a clear message if the file is missing columns the dashboard needs
+missing = [c for c in REQUIRED if c not in raw.columns]
+if missing:
+    st.error("This file is missing required columns: " + ", ".join(missing))
+    st.stop()
+
+df = prepare(raw)
+
+# Stop if the creation dates could not be read at all
+if df["created_date"].notna().sum() == 0:
+    st.error("The created_date column could not be read as dates (use YYYY-MM-DD).")
+    st.stop()
+
+# Warn if the file has stage names the dashboard does not recognise
+unexpected = sorted(set(df["current_stage"].dropna().unique()) - set(EXPECTED_STAGES))
+if unexpected:
+    st.warning("Unrecognised values in current_stage: " + ", ".join(unexpected)
+               + ". Expected: " + ", ".join(EXPECTED_STAGES)
+               + ". Deals with other labels may be miscounted.")
 
 # ── Sidebar filters ──
 st.sidebar.header("Filters")
