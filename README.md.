@@ -2,7 +2,7 @@
 
 An interactive dashboard that shows where leads drop off in a B2B SaaS sales funnel, which lead sources actually convert, and how revenue splits by company size and sales rep.
 
-**Live demo:** _add your Streamlit link here_
+**Live demo:** [saas-funnel-dashboard.streamlit.app](https://saas-funnel-dashboard.streamlit.app)
 
 ![Dashboard screenshot](screenshot.png)
 
