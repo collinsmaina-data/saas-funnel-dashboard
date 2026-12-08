@@ -1,0 +1,1301 @@
+lead_id,created_date,lead_source,company_size,industry,sales_rep,current_stage,mql_date,demo_booked_date,days_mql_to_demo_booked,demo_completed_date,trial_start_date,closed_date,deal_value,churned
+L-5001,2026-05-23,LinkedIn,Enterprise (200+),Retail,Tom Wilson,Demo Booked,2026-05-24,2026-05-28,4.0,,,,0.0,False
+L-5002,2026-06-14,Referral,SMB (11-50),EdTech,Priya Patel,Demo Booked,2026-06-15,2026-06-29,14.0,,,,0.0,False
+L-5003,2026-06-03,Webinar,Mid-Market (51-200),HealthTech,Priya Patel,Demo Completed,2026-06-06,2026-06-18,12.0,2026-06-20,,,0.0,False
+L-5004,2026-06-14,Organic Search,Enterprise (200+),HealthTech,Maria Santos,Demo Completed,2026-06-16,2026-06-22,6.0,2026-06-24,,,0.0,False
+L-5005,2026-05-27,Organic Search,Startup (1-10),Retail,Alex Thompson,Demo Booked,2026-05-28,2026-06-11,14.0,,,,0.0,False
+L-5006,2026-05-14,LinkedIn,Mid-Market (51-200),Marketing,Priya Patel,Closed Lost,2026-05-16,2026-05-25,9.0,2026-06-01,2026-06-02,,0.0,False
+L-5007,2026-05-07,Paid Ads,Mid-Market (51-200),FinTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5008,2026-05-20,LinkedIn,Mid-Market (51-200),Retail,Tom Wilson,Demo Completed,2026-05-21,2026-05-27,6.0,2026-05-29,,,0.0,False
+L-5009,2026-05-16,LinkedIn,Startup (1-10),Logistics,James Chen,MQL,2026-05-18,,,,,,0.0,False
+L-5010,2026-06-16,Cold Outreach,SMB (11-50),EdTech,James Chen,Lead,,,,,,,0.0,False
+L-5011,2026-04-18,LinkedIn,Startup (1-10),FinTech,Tom Wilson,Demo Completed,2026-04-21,2026-04-30,9.0,2026-05-07,,,0.0,False
+L-5012,2026-04-04,Organic Search,SMB (11-50),FinTech,Priya Patel,Demo Completed,2026-04-06,2026-04-17,11.0,2026-04-23,,,0.0,False
+L-5013,2026-06-28,Organic Search,SMB (11-50),FinTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5014,2026-05-02,LinkedIn,SMB (11-50),Logistics,Maria Santos,Lead,,,,,,,0.0,False
+L-5015,2026-06-09,Paid Ads,Enterprise (200+),EdTech,James Chen,Lead,,,,,,,0.0,False
+L-5016,2026-06-08,Paid Ads,SMB (11-50),Logistics,Tom Wilson,Lead,,,,,,,0.0,False
+L-5017,2026-04-02,Referral,SMB (11-50),Marketing,Alex Thompson,Demo Completed,2026-04-03,2026-04-07,4.0,2026-04-08,,,0.0,False
+L-5018,2026-06-26,Organic Search,Startup (1-10),Marketing,Tom Wilson,Lead,,,,,,,0.0,False
+L-5019,2026-05-11,Organic Search,SMB (11-50),Logistics,Tom Wilson,Demo Completed,2026-05-14,2026-05-25,11.0,2026-06-01,,,0.0,False
+L-5020,2026-06-23,Organic Search,SMB (11-50),HealthTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5021,2026-04-23,LinkedIn,Mid-Market (51-200),Marketing,Alex Thompson,Demo Completed,2026-04-26,2026-05-10,14.0,2026-05-16,,,0.0,False
+L-5022,2026-04-20,Cold Outreach,Startup (1-10),Retail,Alex Thompson,Lead,,,,,,,0.0,False
+L-5023,2026-05-14,LinkedIn,Startup (1-10),Marketing,Tom Wilson,Lead,,,,,,,0.0,False
+L-5024,2026-05-13,LinkedIn,Startup (1-10),Retail,James Chen,Lead,,,,,,,0.0,False
+L-5025,2026-05-08,Referral,Mid-Market (51-200),Logistics,James Chen,Lead,,,,,,,0.0,False
+L-5026,2026-06-23,Cold Outreach,SMB (11-50),Retail,Tom Wilson,Demo Completed,2026-06-24,2026-06-25,1.0,2026-06-27,,,0.0,False
+L-5027,2026-04-18,Paid Ads,SMB (11-50),Marketing,James Chen,Demo Completed,2026-04-19,2026-04-29,10.0,2026-05-03,,,0.0,False
+L-5028,2026-06-13,LinkedIn,Startup (1-10),Retail,Maria Santos,Lead,,,,,,,0.0,False
+L-5029,2026-04-04,Webinar,Mid-Market (51-200),Marketing,James Chen,Demo Booked,2026-04-06,2026-04-11,5.0,,,,0.0,False
+L-5030,2026-05-28,Organic Search,Mid-Market (51-200),FinTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5031,2026-04-12,Cold Outreach,Startup (1-10),HealthTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5032,2026-05-29,Paid Ads,Mid-Market (51-200),Marketing,Alex Thompson,Lead,,,,,,,0.0,False
+L-5033,2026-06-14,Organic Search,Mid-Market (51-200),EdTech,Tom Wilson,Demo Booked,2026-06-16,2026-06-29,13.0,,,,0.0,False
+L-5034,2026-05-30,LinkedIn,Enterprise (200+),Logistics,Priya Patel,MQL,2026-05-31,,,,,,0.0,False
+L-5035,2026-06-16,Paid Ads,SMB (11-50),Marketing,James Chen,Lead,,,,,,,0.0,False
+L-5036,2026-05-31,Organic Search,SMB (11-50),HealthTech,Priya Patel,Demo Completed,2026-06-01,2026-06-04,3.0,2026-06-07,,,0.0,False
+L-5037,2026-04-19,Paid Ads,Startup (1-10),Retail,Tom Wilson,Demo Booked,2026-04-20,2026-05-02,12.0,,,,0.0,False
+L-5038,2026-06-08,Paid Ads,Startup (1-10),Retail,Maria Santos,MQL,2026-06-10,,,,,,0.0,False
+L-5039,2026-05-10,Organic Search,Mid-Market (51-200),FinTech,James Chen,Lead,,,,,,,0.0,False
+L-5040,2026-06-06,Referral,Mid-Market (51-200),FinTech,Priya Patel,MQL,2026-06-09,,,,,,0.0,False
+L-5041,2026-06-08,Paid Ads,Startup (1-10),HealthTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5042,2026-04-06,Paid Ads,Startup (1-10),Retail,Maria Santos,Lead,,,,,,,0.0,False
+L-5043,2026-06-12,Webinar,Enterprise (200+),Logistics,James Chen,Demo Booked,2026-06-15,2026-06-20,5.0,,,,0.0,False
+L-5044,2026-04-19,Referral,Mid-Market (51-200),FinTech,James Chen,MQL,2026-04-21,,,,,,0.0,False
+L-5045,2026-04-04,Organic Search,SMB (11-50),Logistics,Maria Santos,MQL,2026-04-05,,,,,,0.0,False
+L-5046,2026-06-12,Cold Outreach,SMB (11-50),Marketing,James Chen,Lead,,,,,,,0.0,False
+L-5047,2026-06-23,Paid Ads,Mid-Market (51-200),Retail,Priya Patel,MQL,2026-06-26,,,,,,0.0,False
+L-5048,2026-04-09,Paid Ads,Startup (1-10),HealthTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5049,2026-05-11,Paid Ads,Enterprise (200+),Retail,Priya Patel,Demo Completed,2026-05-14,2026-05-25,11.0,2026-05-27,,,0.0,False
+L-5050,2026-04-29,Organic Search,Startup (1-10),Logistics,Tom Wilson,Lead,,,,,,,0.0,False
+L-5051,2026-06-20,Paid Ads,SMB (11-50),Retail,Priya Patel,MQL,2026-06-22,,,,,,0.0,False
+L-5052,2026-05-22,Paid Ads,Startup (1-10),Logistics,Alex Thompson,Demo Completed,2026-05-24,2026-05-27,3.0,2026-06-01,,,0.0,False
+L-5053,2026-06-30,LinkedIn,SMB (11-50),FinTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5054,2026-05-01,Paid Ads,Startup (1-10),Marketing,Maria Santos,Lead,,,,,,,0.0,False
+L-5055,2026-06-15,Paid Ads,Enterprise (200+),EdTech,Alex Thompson,Demo Booked,2026-06-17,2026-06-25,8.0,,,,0.0,False
+L-5056,2026-05-17,LinkedIn,Startup (1-10),EdTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5057,2026-06-29,Referral,Mid-Market (51-200),Retail,Tom Wilson,Lead,,,,,,,0.0,False
+L-5058,2026-05-01,LinkedIn,Mid-Market (51-200),EdTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5059,2026-06-16,Paid Ads,Enterprise (200+),HealthTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5060,2026-04-26,Paid Ads,SMB (11-50),Marketing,James Chen,Lead,,,,,,,0.0,False
+L-5061,2026-05-24,Referral,Startup (1-10),Retail,Maria Santos,Demo Completed,2026-05-27,2026-06-08,12.0,2026-06-15,,,0.0,False
+L-5062,2026-05-08,Organic Search,Mid-Market (51-200),EdTech,James Chen,Lead,,,,,,,0.0,False
+L-5063,2026-06-12,Paid Ads,Mid-Market (51-200),Marketing,Alex Thompson,MQL,2026-06-15,,,,,,0.0,False
+L-5064,2026-05-08,Organic Search,Mid-Market (51-200),Logistics,James Chen,MQL,2026-05-11,,,,,,0.0,False
+L-5065,2026-04-11,Paid Ads,SMB (11-50),HealthTech,James Chen,Closed Lost,2026-04-13,2026-04-25,12.0,2026-04-30,2026-05-02,,0.0,False
+L-5066,2026-04-10,Referral,Mid-Market (51-200),HealthTech,Maria Santos,MQL,2026-04-13,,,,,,0.0,False
+L-5067,2026-05-27,LinkedIn,Mid-Market (51-200),FinTech,Maria Santos,MQL,2026-05-28,,,,,,0.0,False
+L-5068,2026-04-07,Organic Search,SMB (11-50),Retail,Tom Wilson,Demo Booked,2026-04-09,2026-04-12,3.0,,,,0.0,False
+L-5069,2026-06-08,Referral,SMB (11-50),Retail,Tom Wilson,Demo Completed,2026-06-09,2026-06-22,13.0,2026-06-29,,,0.0,False
+L-5070,2026-04-11,LinkedIn,SMB (11-50),EdTech,Priya Patel,MQL,2026-04-12,,,,,,0.0,False
+L-5071,2026-05-10,Organic Search,SMB (11-50),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-5072,2026-05-23,Cold Outreach,SMB (11-50),FinTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5073,2026-06-20,LinkedIn,Startup (1-10),EdTech,Tom Wilson,Demo Booked,2026-06-21,2026-06-26,5.0,,,,0.0,False
+L-5074,2026-05-09,Referral,SMB (11-50),Retail,Alex Thompson,Demo Completed,2026-05-12,2026-05-19,7.0,2026-05-22,,,0.0,False
+L-5075,2026-06-04,Paid Ads,Mid-Market (51-200),HealthTech,Tom Wilson,MQL,2026-06-06,,,,,,0.0,False
+L-5076,2026-05-05,Paid Ads,Mid-Market (51-200),FinTech,Priya Patel,MQL,2026-05-07,,,,,,0.0,False
+L-5077,2026-05-14,LinkedIn,Startup (1-10),Marketing,Tom Wilson,Demo Completed,2026-05-16,2026-05-21,5.0,2026-05-24,,,0.0,False
+L-5078,2026-06-10,Paid Ads,Startup (1-10),Marketing,Priya Patel,MQL,2026-06-13,,,,,,0.0,False
+L-5079,2026-06-13,LinkedIn,Mid-Market (51-200),Retail,Priya Patel,Demo Completed,2026-06-16,2026-06-20,4.0,2026-06-22,,,0.0,False
+L-5080,2026-06-14,LinkedIn,Startup (1-10),Marketing,Priya Patel,Demo Booked,2026-06-15,2026-06-28,13.0,,,,0.0,False
+L-5081,2026-06-17,Paid Ads,SMB (11-50),Marketing,James Chen,MQL,2026-06-19,,,,,,0.0,False
+L-5082,2026-04-25,Paid Ads,SMB (11-50),Marketing,Maria Santos,Lead,,,,,,,0.0,False
+L-5083,2026-05-09,Paid Ads,Enterprise (200+),EdTech,Tom Wilson,MQL,2026-05-11,,,,,,0.0,False
+L-5084,2026-06-26,LinkedIn,Mid-Market (51-200),EdTech,James Chen,Lead,,,,,,,0.0,False
+L-5085,2026-05-01,Paid Ads,SMB (11-50),Marketing,Tom Wilson,Lead,,,,,,,0.0,False
+L-5086,2026-06-09,Webinar,SMB (11-50),HealthTech,Alex Thompson,Demo Completed,2026-06-12,2026-06-15,3.0,2026-06-22,,,0.0,False
+L-5087,2026-05-25,Referral,Mid-Market (51-200),FinTech,Alex Thompson,Closed Won,2026-05-28,2026-05-30,2.0,2026-06-02,2026-06-06,2026-06-17,41465.87,False
+L-5088,2026-05-05,Cold Outreach,Mid-Market (51-200),Logistics,James Chen,Demo Completed,2026-05-07,2026-05-09,2.0,2026-05-15,,,0.0,False
+L-5089,2026-06-09,Paid Ads,Startup (1-10),Logistics,Alex Thompson,Lead,,,,,,,0.0,False
+L-5090,2026-05-17,Paid Ads,Mid-Market (51-200),Marketing,Tom Wilson,MQL,2026-05-19,,,,,,0.0,False
+L-5091,2026-05-21,Paid Ads,Startup (1-10),Retail,Alex Thompson,MQL,2026-05-24,,,,,,0.0,False
+L-5092,2026-06-23,Organic Search,Mid-Market (51-200),EdTech,Alex Thompson,Demo Booked,2026-06-26,2026-06-29,3.0,,,,0.0,False
+L-5093,2026-04-12,LinkedIn,SMB (11-50),Marketing,Priya Patel,Lead,,,,,,,0.0,False
+L-5094,2026-05-15,Paid Ads,Mid-Market (51-200),EdTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5095,2026-05-25,Organic Search,Startup (1-10),EdTech,Maria Santos,Closed Lost,2026-05-26,2026-06-04,9.0,2026-06-06,2026-06-12,,0.0,False
+L-5096,2026-04-08,Webinar,Startup (1-10),HealthTech,Maria Santos,MQL,2026-04-10,,,,,,0.0,False
+L-5097,2026-04-12,Organic Search,Mid-Market (51-200),FinTech,James Chen,Lead,,,,,,,0.0,False
+L-5098,2026-05-25,Cold Outreach,Startup (1-10),FinTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5099,2026-05-04,Paid Ads,Startup (1-10),EdTech,Tom Wilson,MQL,2026-05-06,,,,,,0.0,False
+L-5100,2026-06-08,Organic Search,Startup (1-10),FinTech,James Chen,MQL,2026-06-09,,,,,,0.0,False
+L-5101,2026-05-22,LinkedIn,Mid-Market (51-200),Retail,Priya Patel,Lead,,,,,,,0.0,False
+L-5102,2026-05-22,LinkedIn,Mid-Market (51-200),Logistics,Maria Santos,Closed Lost,2026-05-24,2026-05-27,3.0,2026-05-29,2026-05-31,,0.0,False
+L-5103,2026-06-14,Referral,SMB (11-50),FinTech,Priya Patel,Demo Completed,2026-06-17,2026-06-23,6.0,2026-06-25,,,0.0,False
+L-5104,2026-06-14,Paid Ads,Startup (1-10),Retail,James Chen,Lead,,,,,,,0.0,False
+L-5105,2026-06-17,Paid Ads,SMB (11-50),Retail,James Chen,Lead,,,,,,,0.0,False
+L-5106,2026-05-13,Paid Ads,Startup (1-10),Marketing,Maria Santos,Lead,,,,,,,0.0,False
+L-5107,2026-05-18,Organic Search,Startup (1-10),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-5108,2026-06-29,Paid Ads,Mid-Market (51-200),EdTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5109,2026-06-11,Cold Outreach,Startup (1-10),FinTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5110,2026-05-31,Paid Ads,Startup (1-10),EdTech,Priya Patel,Closed Won,2026-06-03,2026-06-04,1.0,2026-06-09,2026-06-13,2026-06-29,8229.04,False
+L-5111,2026-05-24,Paid Ads,SMB (11-50),FinTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5112,2026-05-08,Cold Outreach,SMB (11-50),Marketing,Alex Thompson,MQL,2026-05-10,,,,,,0.0,False
+L-5113,2026-06-02,LinkedIn,Enterprise (200+),Marketing,Maria Santos,MQL,2026-06-05,,,,,,0.0,False
+L-5114,2026-04-12,LinkedIn,Startup (1-10),Marketing,Tom Wilson,Demo Completed,2026-04-15,2026-04-17,2.0,2026-04-18,,,0.0,False
+L-5115,2026-06-23,Paid Ads,SMB (11-50),Logistics,Maria Santos,Lead,,,,,,,0.0,False
+L-5116,2026-05-22,LinkedIn,Enterprise (200+),HealthTech,James Chen,MQL,2026-05-25,,,,,,0.0,False
+L-5117,2026-05-15,Cold Outreach,Enterprise (200+),EdTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5118,2026-05-07,Webinar,SMB (11-50),Logistics,Alex Thompson,Closed Won,2026-05-09,2026-05-13,4.0,2026-05-19,2026-05-21,2026-06-06,16456.72,False
+L-5119,2026-05-05,LinkedIn,Mid-Market (51-200),Retail,Maria Santos,Demo Booked,2026-05-06,2026-05-14,8.0,,,,0.0,False
+L-5120,2026-04-29,Organic Search,SMB (11-50),HealthTech,Alex Thompson,MQL,2026-04-30,,,,,,0.0,False
+L-5121,2026-06-03,Paid Ads,Mid-Market (51-200),HealthTech,James Chen,Lead,,,,,,,0.0,False
+L-5122,2026-05-07,Paid Ads,SMB (11-50),Logistics,Alex Thompson,MQL,2026-05-10,,,,,,0.0,False
+L-5123,2026-04-29,Paid Ads,Enterprise (200+),EdTech,Alex Thompson,Demo Completed,2026-04-30,2026-05-03,3.0,2026-05-10,,,0.0,False
+L-5124,2026-06-20,Paid Ads,SMB (11-50),HealthTech,Priya Patel,MQL,2026-06-23,,,,,,0.0,False
+L-5125,2026-04-30,Paid Ads,SMB (11-50),Marketing,James Chen,Demo Booked,2026-05-03,2026-05-06,3.0,,,,0.0,False
+L-5126,2026-04-03,Organic Search,Startup (1-10),HealthTech,Alex Thompson,MQL,2026-04-06,,,,,,0.0,False
+L-5127,2026-06-24,Cold Outreach,Mid-Market (51-200),Marketing,Tom Wilson,MQL,2026-06-25,,,,,,0.0,False
+L-5128,2026-04-20,Paid Ads,Mid-Market (51-200),EdTech,James Chen,Lead,,,,,,,0.0,False
+L-5129,2026-04-15,Organic Search,SMB (11-50),EdTech,James Chen,Lead,,,,,,,0.0,False
+L-5130,2026-06-12,Organic Search,SMB (11-50),Marketing,James Chen,MQL,2026-06-15,,,,,,0.0,False
+L-5131,2026-05-26,Referral,Mid-Market (51-200),HealthTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5132,2026-05-05,Paid Ads,Startup (1-10),Retail,Tom Wilson,Lead,,,,,,,0.0,False
+L-5133,2026-06-02,Organic Search,Startup (1-10),Marketing,Priya Patel,Lead,,,,,,,0.0,False
+L-5134,2026-06-29,Paid Ads,Mid-Market (51-200),FinTech,Tom Wilson,MQL,2026-06-30,,,,,,0.0,False
+L-5135,2026-04-01,Paid Ads,Mid-Market (51-200),Retail,Maria Santos,Lead,,,,,,,0.0,False
+L-5136,2026-06-19,Organic Search,Startup (1-10),Logistics,Tom Wilson,Demo Booked,2026-06-21,2026-06-29,8.0,,,,0.0,False
+L-5137,2026-06-30,Paid Ads,SMB (11-50),Marketing,Maria Santos,Lead,,,,,,,0.0,False
+L-5138,2026-05-10,Webinar,Startup (1-10),HealthTech,James Chen,Lead,,,,,,,0.0,False
+L-5139,2026-05-08,LinkedIn,Mid-Market (51-200),Logistics,Maria Santos,Lead,,,,,,,0.0,False
+L-5140,2026-04-20,Paid Ads,Mid-Market (51-200),Logistics,James Chen,Lead,,,,,,,0.0,False
+L-5141,2026-05-13,Organic Search,Startup (1-10),FinTech,Maria Santos,Demo Completed,2026-05-14,2026-05-24,10.0,2026-05-30,,,0.0,False
+L-5142,2026-05-05,Paid Ads,Mid-Market (51-200),Logistics,James Chen,Lead,,,,,,,0.0,False
+L-5143,2026-06-22,Organic Search,SMB (11-50),HealthTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5144,2026-04-27,Paid Ads,Mid-Market (51-200),HealthTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5145,2026-05-25,Paid Ads,Mid-Market (51-200),Retail,Maria Santos,Demo Completed,2026-05-27,2026-06-02,6.0,2026-06-06,,,0.0,False
+L-5146,2026-04-09,Webinar,Enterprise (200+),Marketing,Tom Wilson,MQL,2026-04-11,,,,,,0.0,False
+L-5147,2026-04-25,Paid Ads,Mid-Market (51-200),Logistics,James Chen,MQL,2026-04-27,,,,,,0.0,False
+L-5148,2026-04-19,Paid Ads,Startup (1-10),FinTech,James Chen,Lead,,,,,,,0.0,False
+L-5149,2026-06-12,Paid Ads,Startup (1-10),EdTech,Priya Patel,MQL,2026-06-15,,,,,,0.0,False
+L-5150,2026-06-03,Organic Search,SMB (11-50),EdTech,Tom Wilson,Demo Booked,2026-06-05,2026-06-16,11.0,,,,0.0,False
+L-5151,2026-05-08,Paid Ads,Mid-Market (51-200),EdTech,Alex Thompson,MQL,2026-05-11,,,,,,0.0,False
+L-5152,2026-05-16,LinkedIn,Startup (1-10),Logistics,James Chen,Demo Completed,2026-05-17,2026-05-31,14.0,2026-06-03,,,0.0,False
+L-5153,2026-04-15,Paid Ads,SMB (11-50),HealthTech,Maria Santos,MQL,2026-04-16,,,,,,0.0,False
+L-5154,2026-05-13,Referral,SMB (11-50),Marketing,James Chen,MQL,2026-05-15,,,,,,0.0,False
+L-5155,2026-05-09,Organic Search,SMB (11-50),Retail,James Chen,Lead,,,,,,,0.0,False
+L-5156,2026-05-22,Referral,Startup (1-10),Retail,Tom Wilson,Demo Completed,2026-05-24,2026-06-04,11.0,2026-06-11,,,0.0,False
+L-5157,2026-05-29,Organic Search,Mid-Market (51-200),HealthTech,Maria Santos,MQL,2026-05-30,,,,,,0.0,False
+L-5158,2026-06-21,Organic Search,Mid-Market (51-200),FinTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5159,2026-05-08,Paid Ads,Enterprise (200+),HealthTech,Maria Santos,MQL,2026-05-09,,,,,,0.0,False
+L-5160,2026-04-05,Paid Ads,SMB (11-50),HealthTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5161,2026-05-25,Webinar,SMB (11-50),Retail,Maria Santos,MQL,2026-05-27,,,,,,0.0,False
+L-5162,2026-06-08,Paid Ads,Mid-Market (51-200),HealthTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5163,2026-06-28,Paid Ads,Enterprise (200+),Marketing,Priya Patel,Lead,,,,,,,0.0,False
+L-5164,2026-06-09,Organic Search,Startup (1-10),HealthTech,James Chen,MQL,2026-06-10,,,,,,0.0,False
+L-5165,2026-06-07,Paid Ads,SMB (11-50),EdTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5166,2026-05-12,Paid Ads,Mid-Market (51-200),EdTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5167,2026-06-20,Cold Outreach,Startup (1-10),Marketing,Alex Thompson,Demo Booked,2026-06-23,2026-06-26,3.0,,,,0.0,False
+L-5168,2026-05-24,Webinar,Startup (1-10),FinTech,James Chen,Lead,,,,,,,0.0,False
+L-5169,2026-05-03,Organic Search,SMB (11-50),Logistics,Alex Thompson,Demo Booked,2026-05-04,2026-05-14,10.0,,,,0.0,False
+L-5170,2026-05-13,LinkedIn,Startup (1-10),EdTech,Maria Santos,MQL,2026-05-15,,,,,,0.0,False
+L-5171,2026-05-11,Webinar,SMB (11-50),FinTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5172,2026-06-02,LinkedIn,SMB (11-50),Retail,James Chen,Lead,,,,,,,0.0,False
+L-5173,2026-04-26,Paid Ads,Startup (1-10),Retail,Tom Wilson,Lead,,,,,,,0.0,False
+L-5174,2026-06-16,LinkedIn,SMB (11-50),Marketing,Priya Patel,MQL,2026-06-19,,,,,,0.0,False
+L-5175,2026-06-27,Organic Search,Startup (1-10),EdTech,Tom Wilson,MQL,2026-06-30,,,,,,0.0,False
+L-5176,2026-04-06,Paid Ads,SMB (11-50),HealthTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5177,2026-06-12,Paid Ads,SMB (11-50),FinTech,Alex Thompson,MQL,2026-06-15,,,,,,0.0,False
+L-5178,2026-05-17,Organic Search,Startup (1-10),Logistics,Maria Santos,Lead,,,,,,,0.0,False
+L-5179,2026-04-30,Paid Ads,Startup (1-10),Retail,James Chen,MQL,2026-05-01,,,,,,0.0,False
+L-5180,2026-04-23,Cold Outreach,Enterprise (200+),EdTech,Alex Thompson,MQL,2026-04-24,,,,,,0.0,False
+L-5181,2026-06-27,Paid Ads,Mid-Market (51-200),Retail,Tom Wilson,Lead,,,,,,,0.0,False
+L-5182,2026-06-28,Cold Outreach,Mid-Market (51-200),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-5183,2026-04-10,Paid Ads,SMB (11-50),Retail,Tom Wilson,MQL,2026-04-11,,,,,,0.0,False
+L-5184,2026-06-11,Paid Ads,Enterprise (200+),Logistics,Priya Patel,MQL,2026-06-13,,,,,,0.0,False
+L-5185,2026-04-12,Paid Ads,Startup (1-10),Retail,Tom Wilson,Lead,,,,,,,0.0,False
+L-5186,2026-05-25,Referral,Startup (1-10),Logistics,James Chen,Demo Completed,2026-05-27,2026-06-03,7.0,2026-06-04,,,0.0,False
+L-5187,2026-05-27,Paid Ads,Enterprise (200+),Retail,James Chen,MQL,2026-05-30,,,,,,0.0,False
+L-5188,2026-05-06,Paid Ads,SMB (11-50),HealthTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5189,2026-06-18,Referral,SMB (11-50),Marketing,Priya Patel,Lead,,,,,,,0.0,False
+L-5190,2026-04-11,Paid Ads,Mid-Market (51-200),EdTech,Maria Santos,MQL,2026-04-13,,,,,,0.0,False
+L-5191,2026-05-26,LinkedIn,SMB (11-50),HealthTech,Alex Thompson,Closed Lost,2026-05-28,2026-06-04,7.0,2026-06-05,2026-06-09,,0.0,False
+L-5192,2026-04-23,Paid Ads,Mid-Market (51-200),FinTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5193,2026-05-02,Cold Outreach,SMB (11-50),EdTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5194,2026-05-11,Webinar,Startup (1-10),Marketing,Tom Wilson,Lead,,,,,,,0.0,False
+L-5195,2026-05-31,LinkedIn,Mid-Market (51-200),Retail,Priya Patel,Demo Completed,2026-06-03,2026-06-13,10.0,2026-06-15,,,0.0,False
+L-5196,2026-04-06,Referral,Mid-Market (51-200),EdTech,Priya Patel,Closed Lost,2026-04-07,2026-04-17,10.0,2026-04-23,2026-04-28,,0.0,False
+L-5197,2026-05-11,Organic Search,Mid-Market (51-200),FinTech,Priya Patel,MQL,2026-05-12,,,,,,0.0,False
+L-5198,2026-04-01,Webinar,Mid-Market (51-200),Marketing,James Chen,Demo Completed,2026-04-04,2026-04-13,9.0,2026-04-18,,,0.0,False
+L-5199,2026-04-29,LinkedIn,Mid-Market (51-200),Retail,Tom Wilson,Lead,,,,,,,0.0,False
+L-5200,2026-04-03,Organic Search,SMB (11-50),FinTech,Priya Patel,Demo Completed,2026-04-05,2026-04-06,1.0,2026-04-10,,,0.0,False
+L-5201,2026-04-01,Cold Outreach,SMB (11-50),Marketing,Priya Patel,Closed Lost,2026-04-03,2026-04-07,4.0,2026-04-14,2026-04-18,,0.0,False
+L-5202,2026-05-01,Paid Ads,Mid-Market (51-200),Logistics,Maria Santos,Lead,,,,,,,0.0,False
+L-5203,2026-05-04,Paid Ads,SMB (11-50),FinTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5204,2026-06-24,Referral,Startup (1-10),EdTech,James Chen,Lead,,,,,,,0.0,False
+L-5205,2026-06-04,LinkedIn,Mid-Market (51-200),Logistics,Alex Thompson,Lead,,,,,,,0.0,False
+L-5206,2026-06-08,Paid Ads,SMB (11-50),HealthTech,James Chen,Demo Booked,2026-06-11,2026-06-15,4.0,,,,0.0,False
+L-5207,2026-04-11,Organic Search,Mid-Market (51-200),EdTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5208,2026-04-19,Organic Search,Startup (1-10),FinTech,Alex Thompson,Demo Completed,2026-04-22,2026-05-01,9.0,2026-05-02,,,0.0,False
+L-5209,2026-04-10,Webinar,Mid-Market (51-200),HealthTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5210,2026-05-12,Referral,Mid-Market (51-200),Retail,Maria Santos,Closed Won,2026-05-15,2026-05-25,10.0,2026-05-30,2026-06-01,2026-06-15,139883.49,False
+L-5211,2026-05-03,Cold Outreach,Mid-Market (51-200),Retail,Maria Santos,Closed Lost,2026-05-06,2026-05-08,2.0,2026-05-12,2026-05-13,,0.0,False
+L-5212,2026-06-05,Cold Outreach,SMB (11-50),Retail,Maria Santos,Demo Completed,2026-06-07,2026-06-13,6.0,2026-06-17,,,0.0,False
+L-5213,2026-06-23,Organic Search,Startup (1-10),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-5214,2026-06-09,Cold Outreach,Mid-Market (51-200),FinTech,Tom Wilson,Demo Completed,2026-06-10,2026-06-21,11.0,2026-06-22,,,0.0,False
+L-5215,2026-05-12,Webinar,Mid-Market (51-200),Marketing,Tom Wilson,MQL,2026-05-14,,,,,,0.0,False
+L-5216,2026-04-04,Organic Search,Startup (1-10),Logistics,James Chen,Demo Completed,2026-04-07,2026-04-17,10.0,2026-04-18,,,0.0,False
+L-5217,2026-06-11,Organic Search,SMB (11-50),EdTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5218,2026-06-30,Paid Ads,SMB (11-50),FinTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5219,2026-04-10,Paid Ads,Enterprise (200+),HealthTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5220,2026-06-17,Organic Search,SMB (11-50),HealthTech,Maria Santos,MQL,2026-06-18,,,,,,0.0,False
+L-5221,2026-05-02,Paid Ads,Startup (1-10),FinTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5222,2026-04-11,Referral,Startup (1-10),EdTech,Priya Patel,MQL,2026-04-12,,,,,,0.0,False
+L-5223,2026-06-08,LinkedIn,Startup (1-10),Marketing,Priya Patel,Lead,,,,,,,0.0,False
+L-5224,2026-06-13,LinkedIn,SMB (11-50),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-5225,2026-05-28,Organic Search,Startup (1-10),Logistics,James Chen,Lead,,,,,,,0.0,False
+L-5226,2026-04-13,LinkedIn,Enterprise (200+),Logistics,James Chen,Lead,,,,,,,0.0,False
+L-5227,2026-05-04,LinkedIn,Startup (1-10),Logistics,Maria Santos,Lead,,,,,,,0.0,False
+L-5228,2026-05-29,Organic Search,Startup (1-10),Logistics,Tom Wilson,Lead,,,,,,,0.0,False
+L-5229,2026-05-13,Organic Search,Startup (1-10),Logistics,Priya Patel,Demo Completed,2026-05-15,2026-05-16,1.0,2026-05-20,,,0.0,False
+L-5230,2026-05-03,Paid Ads,Startup (1-10),HealthTech,Tom Wilson,Demo Completed,2026-05-04,2026-05-12,8.0,2026-05-17,,,0.0,False
+L-5231,2026-06-18,Organic Search,Startup (1-10),Marketing,Tom Wilson,Lead,,,,,,,0.0,False
+L-5232,2026-04-28,Cold Outreach,Mid-Market (51-200),HealthTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5233,2026-05-15,Organic Search,Startup (1-10),HealthTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5234,2026-05-01,Referral,Startup (1-10),HealthTech,James Chen,MQL,2026-05-03,,,,,,0.0,False
+L-5235,2026-04-20,Webinar,Enterprise (200+),Retail,James Chen,Demo Booked,2026-04-23,2026-04-26,3.0,,,,0.0,False
+L-5236,2026-05-06,Paid Ads,Startup (1-10),EdTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5237,2026-04-09,Paid Ads,Startup (1-10),Logistics,James Chen,Lead,,,,,,,0.0,False
+L-5238,2026-04-10,LinkedIn,Startup (1-10),Logistics,Alex Thompson,Closed Lost,2026-04-13,2026-04-25,12.0,2026-04-27,2026-04-30,,0.0,False
+L-5239,2026-05-12,Organic Search,Startup (1-10),FinTech,Priya Patel,Demo Completed,2026-05-13,2026-05-16,3.0,2026-05-21,,,0.0,False
+L-5240,2026-05-05,Organic Search,Mid-Market (51-200),Retail,Maria Santos,Lead,,,,,,,0.0,False
+L-5241,2026-06-20,LinkedIn,Mid-Market (51-200),Marketing,Alex Thompson,MQL,2026-06-23,,,,,,0.0,False
+L-5242,2026-04-24,Organic Search,Startup (1-10),FinTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5243,2026-06-08,Paid Ads,Mid-Market (51-200),Marketing,Tom Wilson,Closed Lost,2026-06-10,2026-06-11,1.0,2026-06-15,2026-06-19,,0.0,False
+L-5244,2026-05-20,Organic Search,Mid-Market (51-200),Retail,Priya Patel,Lead,,,,,,,0.0,False
+L-5245,2026-06-04,Referral,Startup (1-10),Marketing,Tom Wilson,Demo Completed,2026-06-06,2026-06-15,9.0,2026-06-20,,,0.0,False
+L-5246,2026-04-23,Organic Search,Mid-Market (51-200),Retail,Maria Santos,Demo Booked,2026-04-25,2026-04-26,1.0,,,,0.0,False
+L-5247,2026-04-02,Paid Ads,SMB (11-50),Retail,Priya Patel,Lead,,,,,,,0.0,False
+L-5248,2026-04-05,Webinar,Startup (1-10),Marketing,Maria Santos,MQL,2026-04-08,,,,,,0.0,False
+L-5249,2026-06-03,Referral,Mid-Market (51-200),Retail,James Chen,MQL,2026-06-04,,,,,,0.0,False
+L-5250,2026-05-17,Organic Search,SMB (11-50),HealthTech,Tom Wilson,Closed Lost,2026-05-18,2026-05-19,1.0,2026-05-25,2026-06-01,,0.0,False
+L-5251,2026-04-05,Paid Ads,Mid-Market (51-200),Logistics,James Chen,MQL,2026-04-08,,,,,,0.0,False
+L-5252,2026-04-07,Paid Ads,Mid-Market (51-200),Logistics,Alex Thompson,Demo Completed,2026-04-08,2026-04-13,5.0,2026-04-18,,,0.0,False
+L-5253,2026-04-12,Organic Search,SMB (11-50),FinTech,James Chen,Closed Won,2026-04-14,2026-04-16,2.0,2026-04-19,2026-04-20,2026-05-15,9761.84,False
+L-5254,2026-06-17,Paid Ads,SMB (11-50),HealthTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5255,2026-06-03,Cold Outreach,SMB (11-50),FinTech,Alex Thompson,Demo Completed,2026-06-05,2026-06-14,9.0,2026-06-21,,,0.0,False
+L-5256,2026-06-18,Paid Ads,Enterprise (200+),FinTech,Tom Wilson,MQL,2026-06-20,,,,,,0.0,False
+L-5257,2026-06-21,Organic Search,Mid-Market (51-200),HealthTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5258,2026-06-22,Paid Ads,Startup (1-10),Retail,Maria Santos,Lead,,,,,,,0.0,False
+L-5259,2026-04-06,Paid Ads,SMB (11-50),EdTech,Priya Patel,Demo Booked,2026-04-08,2026-04-09,1.0,,,,0.0,False
+L-5260,2026-06-21,Organic Search,Mid-Market (51-200),FinTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5261,2026-04-30,Webinar,SMB (11-50),Marketing,Priya Patel,Lead,,,,,,,0.0,False
+L-5262,2026-06-21,Organic Search,Startup (1-10),EdTech,Tom Wilson,MQL,2026-06-22,,,,,,0.0,False
+L-5263,2026-04-10,Organic Search,Enterprise (200+),FinTech,James Chen,MQL,2026-04-11,,,,,,0.0,False
+L-5264,2026-05-02,Paid Ads,SMB (11-50),FinTech,Tom Wilson,MQL,2026-05-03,,,,,,0.0,False
+L-5265,2026-04-01,Paid Ads,Enterprise (200+),Logistics,James Chen,Lead,,,,,,,0.0,False
+L-5266,2026-05-03,LinkedIn,Mid-Market (51-200),EdTech,Maria Santos,Demo Booked,2026-05-05,2026-05-19,14.0,,,,0.0,False
+L-5267,2026-05-14,Cold Outreach,SMB (11-50),Retail,Alex Thompson,MQL,2026-05-16,,,,,,0.0,False
+L-5268,2026-05-02,Organic Search,SMB (11-50),Retail,Tom Wilson,Lead,,,,,,,0.0,False
+L-5269,2026-04-28,Paid Ads,Mid-Market (51-200),Logistics,Tom Wilson,Lead,,,,,,,0.0,False
+L-5270,2026-06-16,LinkedIn,Enterprise (200+),FinTech,Priya Patel,Demo Booked,2026-06-19,2026-06-27,8.0,,,,0.0,False
+L-5271,2026-05-10,Referral,Startup (1-10),Retail,Tom Wilson,MQL,2026-05-12,,,,,,0.0,False
+L-5272,2026-06-11,Cold Outreach,Mid-Market (51-200),EdTech,James Chen,Lead,,,,,,,0.0,False
+L-5273,2026-05-11,Organic Search,Mid-Market (51-200),Retail,Priya Patel,Lead,,,,,,,0.0,False
+L-5274,2026-06-10,Organic Search,Mid-Market (51-200),HealthTech,Alex Thompson,Demo Completed,2026-06-11,2026-06-12,1.0,2026-06-17,,,0.0,False
+L-5275,2026-05-29,Paid Ads,Enterprise (200+),HealthTech,James Chen,Lead,,,,,,,0.0,False
+L-5276,2026-04-01,Organic Search,Mid-Market (51-200),Retail,Maria Santos,MQL,2026-04-03,,,,,,0.0,False
+L-5277,2026-06-14,Cold Outreach,Startup (1-10),FinTech,Alex Thompson,MQL,2026-06-16,,,,,,0.0,False
+L-5278,2026-05-21,Organic Search,Startup (1-10),EdTech,Maria Santos,Closed Lost,2026-05-22,2026-05-29,7.0,2026-06-04,2026-06-09,,0.0,False
+L-5279,2026-06-09,Organic Search,SMB (11-50),FinTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5280,2026-04-07,Paid Ads,SMB (11-50),Retail,Alex Thompson,Lead,,,,,,,0.0,False
+L-5281,2026-05-01,Organic Search,Startup (1-10),Retail,Maria Santos,Demo Completed,2026-05-04,2026-05-09,5.0,2026-05-16,,,0.0,False
+L-5282,2026-04-16,LinkedIn,SMB (11-50),FinTech,Maria Santos,MQL,2026-04-18,,,,,,0.0,False
+L-5283,2026-06-22,Referral,Enterprise (200+),Logistics,James Chen,MQL,2026-06-23,,,,,,0.0,False
+L-5284,2026-05-24,Paid Ads,SMB (11-50),Retail,Priya Patel,MQL,2026-05-25,,,,,,0.0,False
+L-5285,2026-05-15,Paid Ads,Mid-Market (51-200),Marketing,Priya Patel,Lead,,,,,,,0.0,False
+L-5286,2026-04-28,LinkedIn,Mid-Market (51-200),EdTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5287,2026-04-23,LinkedIn,SMB (11-50),HealthTech,Alex Thompson,MQL,2026-04-24,,,,,,0.0,False
+L-5288,2026-06-29,Paid Ads,Startup (1-10),Retail,Tom Wilson,Lead,,,,,,,0.0,False
+L-5289,2026-04-12,Organic Search,Startup (1-10),Retail,Priya Patel,MQL,2026-04-15,,,,,,0.0,False
+L-5290,2026-04-24,Cold Outreach,Mid-Market (51-200),Retail,Maria Santos,Demo Completed,2026-04-26,2026-05-02,6.0,2026-05-05,,,0.0,False
+L-5291,2026-04-15,Paid Ads,SMB (11-50),Logistics,Alex Thompson,Lead,,,,,,,0.0,False
+L-5292,2026-05-30,Cold Outreach,Mid-Market (51-200),EdTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5293,2026-05-11,Paid Ads,SMB (11-50),FinTech,Tom Wilson,MQL,2026-05-14,,,,,,0.0,False
+L-5294,2026-06-12,Organic Search,Mid-Market (51-200),Marketing,Tom Wilson,MQL,2026-06-13,,,,,,0.0,False
+L-5295,2026-04-24,Paid Ads,Startup (1-10),Retail,Maria Santos,Lead,,,,,,,0.0,False
+L-5296,2026-06-03,Organic Search,Startup (1-10),FinTech,Tom Wilson,Demo Booked,2026-06-05,2026-06-07,2.0,,,,0.0,False
+L-5297,2026-05-15,Referral,SMB (11-50),FinTech,Maria Santos,Demo Completed,2026-05-17,2026-05-27,10.0,2026-05-29,,,0.0,False
+L-5298,2026-06-11,Referral,Startup (1-10),FinTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5299,2026-05-05,LinkedIn,SMB (11-50),Marketing,Tom Wilson,Lead,,,,,,,0.0,False
+L-5300,2026-05-27,Paid Ads,SMB (11-50),Retail,Priya Patel,Demo Booked,2026-05-30,2026-06-01,2.0,,,,0.0,False
+L-5301,2026-04-24,Paid Ads,Startup (1-10),Logistics,Tom Wilson,Closed Lost,2026-04-26,2026-05-01,5.0,2026-05-04,2026-05-06,,0.0,False
+L-5302,2026-06-11,Webinar,SMB (11-50),FinTech,Priya Patel,Demo Completed,2026-06-12,2026-06-16,4.0,2026-06-18,,,0.0,False
+L-5303,2026-06-11,Paid Ads,Startup (1-10),Retail,Alex Thompson,MQL,2026-06-12,,,,,,0.0,False
+L-5304,2026-05-22,Paid Ads,SMB (11-50),Marketing,Alex Thompson,MQL,2026-05-24,,,,,,0.0,False
+L-5305,2026-04-17,Organic Search,Mid-Market (51-200),FinTech,Alex Thompson,MQL,2026-04-18,,,,,,0.0,False
+L-5306,2026-05-15,Paid Ads,Startup (1-10),FinTech,Alex Thompson,MQL,2026-05-16,,,,,,0.0,False
+L-5307,2026-05-30,Organic Search,SMB (11-50),EdTech,Priya Patel,MQL,2026-06-01,,,,,,0.0,False
+L-5308,2026-04-20,Paid Ads,Enterprise (200+),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-5309,2026-05-11,Referral,Mid-Market (51-200),EdTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5310,2026-04-16,Paid Ads,SMB (11-50),Marketing,Priya Patel,Lead,,,,,,,0.0,False
+L-5311,2026-06-06,Paid Ads,Mid-Market (51-200),Retail,James Chen,Demo Completed,2026-06-07,2026-06-12,5.0,2026-06-17,,,0.0,False
+L-5312,2026-05-05,Organic Search,Startup (1-10),Marketing,Maria Santos,Lead,,,,,,,0.0,False
+L-5313,2026-05-03,Referral,SMB (11-50),HealthTech,Priya Patel,Closed Won,2026-05-05,2026-05-09,4.0,2026-05-12,2026-05-19,2026-06-10,32618.75,False
+L-5314,2026-05-18,Cold Outreach,Mid-Market (51-200),Retail,Alex Thompson,MQL,2026-05-20,,,,,,0.0,False
+L-5315,2026-05-13,Organic Search,Mid-Market (51-200),Retail,Priya Patel,Closed Lost,2026-05-14,2026-05-17,3.0,2026-05-19,2026-05-22,,0.0,False
+L-5316,2026-06-03,Paid Ads,Mid-Market (51-200),HealthTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5317,2026-05-14,LinkedIn,Mid-Market (51-200),FinTech,Priya Patel,MQL,2026-05-15,,,,,,0.0,False
+L-5318,2026-05-18,Cold Outreach,Mid-Market (51-200),Retail,Alex Thompson,Lead,,,,,,,0.0,False
+L-5319,2026-04-24,Paid Ads,Enterprise (200+),Retail,James Chen,MQL,2026-04-25,,,,,,0.0,False
+L-5320,2026-05-23,Paid Ads,Enterprise (200+),EdTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5321,2026-06-30,Organic Search,SMB (11-50),Logistics,James Chen,Lead,,,,,,,0.0,False
+L-5322,2026-04-08,Referral,Enterprise (200+),EdTech,Priya Patel,MQL,2026-04-09,,,,,,0.0,False
+L-5323,2026-05-24,Cold Outreach,Startup (1-10),Logistics,James Chen,Lead,,,,,,,0.0,False
+L-5324,2026-04-12,Cold Outreach,SMB (11-50),HealthTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5325,2026-06-01,Cold Outreach,Startup (1-10),Retail,Tom Wilson,MQL,2026-06-02,,,,,,0.0,False
+L-5326,2026-04-18,Paid Ads,Startup (1-10),EdTech,James Chen,Lead,,,,,,,0.0,False
+L-5327,2026-04-30,Paid Ads,SMB (11-50),HealthTech,Alex Thompson,MQL,2026-05-03,,,,,,0.0,False
+L-5328,2026-06-26,Webinar,Mid-Market (51-200),EdTech,Priya Patel,MQL,2026-06-29,,,,,,0.0,False
+L-5329,2026-04-16,Webinar,Mid-Market (51-200),Retail,Priya Patel,Lead,,,,,,,0.0,False
+L-5330,2026-04-06,Webinar,SMB (11-50),Retail,Priya Patel,Churned,2026-04-09,2026-04-17,8.0,2026-04-24,2026-04-27,2026-05-13,8792.5,True
+L-5331,2026-04-28,Referral,Mid-Market (51-200),Marketing,Maria Santos,Demo Completed,2026-04-29,2026-05-08,9.0,2026-05-11,,,0.0,False
+L-5332,2026-05-15,Cold Outreach,SMB (11-50),Retail,Alex Thompson,Lead,,,,,,,0.0,False
+L-5333,2026-04-26,LinkedIn,Enterprise (200+),FinTech,Priya Patel,Closed Lost,2026-04-27,2026-05-11,14.0,2026-05-15,2026-05-16,,0.0,False
+L-5334,2026-06-09,Paid Ads,Mid-Market (51-200),EdTech,James Chen,Lead,,,,,,,0.0,False
+L-5335,2026-05-01,LinkedIn,Mid-Market (51-200),Logistics,Tom Wilson,Lead,,,,,,,0.0,False
+L-5336,2026-04-03,Referral,Mid-Market (51-200),FinTech,Alex Thompson,MQL,2026-04-06,,,,,,0.0,False
+L-5337,2026-04-23,LinkedIn,Startup (1-10),Marketing,James Chen,Demo Booked,2026-04-25,2026-05-07,12.0,,,,0.0,False
+L-5338,2026-04-21,Paid Ads,SMB (11-50),Marketing,Maria Santos,Lead,,,,,,,0.0,False
+L-5339,2026-04-09,Paid Ads,Enterprise (200+),Retail,Maria Santos,Lead,,,,,,,0.0,False
+L-5340,2026-04-09,Organic Search,Enterprise (200+),EdTech,Priya Patel,Closed Lost,2026-04-12,2026-04-24,12.0,2026-04-30,2026-05-04,,0.0,False
+L-5341,2026-05-13,Paid Ads,Mid-Market (51-200),EdTech,James Chen,MQL,2026-05-15,,,,,,0.0,False
+L-5342,2026-04-22,Organic Search,Mid-Market (51-200),HealthTech,Alex Thompson,Demo Completed,2026-04-23,2026-05-05,12.0,2026-05-11,,,0.0,False
+L-5343,2026-04-02,LinkedIn,SMB (11-50),FinTech,James Chen,Demo Booked,2026-04-05,2026-04-16,11.0,,,,0.0,False
+L-5344,2026-06-29,Webinar,Mid-Market (51-200),FinTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5345,2026-04-28,Paid Ads,SMB (11-50),HealthTech,James Chen,Lead,,,,,,,0.0,False
+L-5346,2026-04-02,Organic Search,Mid-Market (51-200),EdTech,Alex Thompson,MQL,2026-04-03,,,,,,0.0,False
+L-5347,2026-05-11,LinkedIn,Enterprise (200+),Logistics,Maria Santos,Closed Lost,2026-05-12,2026-05-23,11.0,2026-05-26,2026-05-28,,0.0,False
+L-5348,2026-06-05,Referral,Startup (1-10),EdTech,Alex Thompson,Demo Completed,2026-06-08,2026-06-11,3.0,2026-06-15,,,0.0,False
+L-5349,2026-04-18,Paid Ads,Mid-Market (51-200),FinTech,Tom Wilson,Demo Completed,2026-04-21,2026-04-27,6.0,2026-04-28,,,0.0,False
+L-5350,2026-05-10,LinkedIn,Mid-Market (51-200),EdTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5351,2026-04-18,Webinar,SMB (11-50),Retail,Priya Patel,Lead,,,,,,,0.0,False
+L-5352,2026-05-13,Paid Ads,Mid-Market (51-200),FinTech,Priya Patel,Demo Booked,2026-05-15,2026-05-23,8.0,,,,0.0,False
+L-5353,2026-04-17,LinkedIn,Mid-Market (51-200),Marketing,Alex Thompson,Demo Completed,2026-04-18,2026-05-02,14.0,2026-05-09,,,0.0,False
+L-5354,2026-04-13,Cold Outreach,Enterprise (200+),FinTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5355,2026-04-08,Referral,Mid-Market (51-200),FinTech,James Chen,MQL,2026-04-09,,,,,,0.0,False
+L-5356,2026-06-19,Organic Search,Mid-Market (51-200),EdTech,Priya Patel,Demo Completed,2026-06-20,2026-06-27,7.0,2026-06-30,,,0.0,False
+L-5357,2026-04-24,Paid Ads,Mid-Market (51-200),EdTech,James Chen,Lead,,,,,,,0.0,False
+L-5358,2026-05-11,Paid Ads,SMB (11-50),Logistics,Maria Santos,Lead,,,,,,,0.0,False
+L-5359,2026-05-21,Referral,Startup (1-10),Retail,Tom Wilson,Demo Completed,2026-05-23,2026-05-31,8.0,2026-06-02,,,0.0,False
+L-5360,2026-06-12,Paid Ads,Mid-Market (51-200),Marketing,Maria Santos,Lead,,,,,,,0.0,False
+L-5361,2026-05-31,Organic Search,Enterprise (200+),Logistics,Tom Wilson,Demo Booked,2026-06-01,2026-06-13,12.0,,,,0.0,False
+L-5362,2026-04-16,Cold Outreach,Startup (1-10),Marketing,Alex Thompson,MQL,2026-04-18,,,,,,0.0,False
+L-5363,2026-05-16,Organic Search,Startup (1-10),Marketing,James Chen,Demo Completed,2026-05-19,2026-05-29,10.0,2026-06-02,,,0.0,False
+L-5364,2026-04-27,LinkedIn,Mid-Market (51-200),EdTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5365,2026-04-06,Webinar,Mid-Market (51-200),Logistics,Maria Santos,Closed Lost,2026-04-09,2026-04-21,12.0,2026-04-24,2026-04-29,,0.0,False
+L-5366,2026-04-07,Paid Ads,SMB (11-50),EdTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5367,2026-04-09,LinkedIn,Mid-Market (51-200),HealthTech,Priya Patel,MQL,2026-04-10,,,,,,0.0,False
+L-5368,2026-06-16,Paid Ads,Startup (1-10),EdTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5369,2026-06-18,Referral,SMB (11-50),Logistics,Tom Wilson,Demo Booked,2026-06-20,2026-06-24,4.0,,,,0.0,False
+L-5370,2026-04-20,Paid Ads,Mid-Market (51-200),EdTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5371,2026-05-09,LinkedIn,Mid-Market (51-200),HealthTech,James Chen,Lead,,,,,,,0.0,False
+L-5372,2026-04-11,Webinar,Mid-Market (51-200),FinTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5373,2026-04-06,Cold Outreach,Mid-Market (51-200),Marketing,Maria Santos,MQL,2026-04-08,,,,,,0.0,False
+L-5374,2026-04-18,LinkedIn,SMB (11-50),EdTech,Alex Thompson,Demo Completed,2026-04-19,2026-04-23,4.0,2026-04-29,,,0.0,False
+L-5375,2026-06-24,LinkedIn,Mid-Market (51-200),Logistics,Tom Wilson,Lead,,,,,,,0.0,False
+L-5376,2026-04-06,Organic Search,Startup (1-10),Logistics,Alex Thompson,MQL,2026-04-07,,,,,,0.0,False
+L-5377,2026-04-25,Paid Ads,SMB (11-50),Retail,Priya Patel,Lead,,,,,,,0.0,False
+L-5378,2026-06-18,LinkedIn,SMB (11-50),HealthTech,James Chen,Lead,,,,,,,0.0,False
+L-5379,2026-06-18,Referral,Enterprise (200+),EdTech,Maria Santos,Demo Completed,2026-06-21,2026-06-24,3.0,2026-06-27,,,0.0,False
+L-5380,2026-05-22,Referral,SMB (11-50),Marketing,Tom Wilson,Demo Completed,2026-05-23,2026-06-05,13.0,2026-06-11,,,0.0,False
+L-5381,2026-04-10,LinkedIn,SMB (11-50),Marketing,Maria Santos,Demo Completed,2026-04-12,2026-04-18,6.0,2026-04-23,,,0.0,False
+L-5382,2026-04-30,Webinar,Mid-Market (51-200),Retail,Tom Wilson,Lead,,,,,,,0.0,False
+L-5383,2026-06-09,Paid Ads,SMB (11-50),Marketing,Tom Wilson,Lead,,,,,,,0.0,False
+L-5384,2026-05-13,Paid Ads,Startup (1-10),Marketing,Tom Wilson,MQL,2026-05-16,,,,,,0.0,False
+L-5385,2026-05-06,Paid Ads,Enterprise (200+),FinTech,Maria Santos,Demo Booked,2026-05-07,2026-05-19,12.0,,,,0.0,False
+L-5386,2026-05-21,Paid Ads,Startup (1-10),Marketing,Tom Wilson,Lead,,,,,,,0.0,False
+L-5387,2026-05-08,Organic Search,SMB (11-50),HealthTech,Alex Thompson,Demo Booked,2026-05-09,2026-05-15,6.0,,,,0.0,False
+L-5388,2026-05-19,Organic Search,Startup (1-10),Marketing,Alex Thompson,Closed Lost,2026-05-20,2026-05-24,4.0,2026-05-28,2026-06-03,,0.0,False
+L-5389,2026-05-29,Webinar,Startup (1-10),Retail,Tom Wilson,Demo Completed,2026-05-31,2026-06-01,1.0,2026-06-04,,,0.0,False
+L-5390,2026-05-11,Paid Ads,Startup (1-10),Logistics,Tom Wilson,MQL,2026-05-12,,,,,,0.0,False
+L-5391,2026-05-25,LinkedIn,Startup (1-10),HealthTech,Maria Santos,MQL,2026-05-27,,,,,,0.0,False
+L-5392,2026-05-20,Organic Search,Startup (1-10),Logistics,Tom Wilson,Lead,,,,,,,0.0,False
+L-5393,2026-05-13,Paid Ads,Startup (1-10),HealthTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5394,2026-04-28,Webinar,Enterprise (200+),FinTech,Alex Thompson,Closed Lost,2026-04-30,2026-05-09,9.0,2026-05-13,2026-05-19,,0.0,False
+L-5395,2026-04-14,LinkedIn,Startup (1-10),Marketing,Tom Wilson,Lead,,,,,,,0.0,False
+L-5396,2026-05-12,LinkedIn,Mid-Market (51-200),HealthTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5397,2026-06-09,Paid Ads,Startup (1-10),Retail,Priya Patel,Demo Booked,2026-06-10,2026-06-20,10.0,,,,0.0,False
+L-5398,2026-05-30,LinkedIn,SMB (11-50),EdTech,James Chen,Lead,,,,,,,0.0,False
+L-5399,2026-05-06,Organic Search,Mid-Market (51-200),Retail,Tom Wilson,Lead,,,,,,,0.0,False
+L-5400,2026-04-29,Cold Outreach,SMB (11-50),Retail,James Chen,MQL,2026-05-02,,,,,,0.0,False
+L-5401,2026-05-14,Paid Ads,Mid-Market (51-200),Marketing,Alex Thompson,Demo Completed,2026-05-17,2026-05-31,14.0,2026-06-03,,,0.0,False
+L-5402,2026-06-15,Organic Search,Startup (1-10),Marketing,Priya Patel,MQL,2026-06-16,,,,,,0.0,False
+L-5403,2026-05-05,Webinar,Startup (1-10),Marketing,James Chen,Lead,,,,,,,0.0,False
+L-5404,2026-06-08,Paid Ads,Mid-Market (51-200),EdTech,Maria Santos,Demo Booked,2026-06-09,2026-06-12,3.0,,,,0.0,False
+L-5405,2026-04-16,LinkedIn,Startup (1-10),EdTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5406,2026-04-30,Organic Search,SMB (11-50),FinTech,Tom Wilson,MQL,2026-05-03,,,,,,0.0,False
+L-5407,2026-06-16,LinkedIn,SMB (11-50),Logistics,Alex Thompson,Lead,,,,,,,0.0,False
+L-5408,2026-05-15,Paid Ads,SMB (11-50),Marketing,Tom Wilson,Lead,,,,,,,0.0,False
+L-5409,2026-05-06,Webinar,SMB (11-50),Retail,James Chen,Closed Won,2026-05-07,2026-05-18,11.0,2026-05-19,2026-05-26,2026-06-22,5144.21,False
+L-5410,2026-04-06,Paid Ads,Startup (1-10),EdTech,Alex Thompson,MQL,2026-04-09,,,,,,0.0,False
+L-5411,2026-04-29,Cold Outreach,Enterprise (200+),Retail,Maria Santos,MQL,2026-04-30,,,,,,0.0,False
+L-5412,2026-05-24,Paid Ads,SMB (11-50),Marketing,Priya Patel,Demo Completed,2026-05-26,2026-06-01,6.0,2026-06-03,,,0.0,False
+L-5413,2026-05-21,LinkedIn,Mid-Market (51-200),HealthTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5414,2026-05-01,Organic Search,Mid-Market (51-200),Marketing,Tom Wilson,MQL,2026-05-03,,,,,,0.0,False
+L-5415,2026-04-22,Paid Ads,SMB (11-50),Marketing,Priya Patel,Lead,,,,,,,0.0,False
+L-5416,2026-05-04,Webinar,Enterprise (200+),EdTech,Alex Thompson,Demo Booked,2026-05-05,2026-05-17,12.0,,,,0.0,False
+L-5417,2026-05-07,LinkedIn,SMB (11-50),HealthTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5418,2026-04-23,Webinar,Enterprise (200+),Logistics,Maria Santos,MQL,2026-04-26,,,,,,0.0,False
+L-5419,2026-05-12,Paid Ads,SMB (11-50),Logistics,James Chen,Closed Lost,2026-05-14,2026-05-17,3.0,2026-05-24,2026-05-27,,0.0,False
+L-5420,2026-06-18,Referral,SMB (11-50),Logistics,James Chen,Demo Completed,2026-06-19,2026-06-23,4.0,2026-06-29,,,0.0,False
+L-5421,2026-05-16,LinkedIn,Mid-Market (51-200),Retail,James Chen,MQL,2026-05-19,,,,,,0.0,False
+L-5422,2026-04-01,Paid Ads,SMB (11-50),EdTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5423,2026-05-29,Paid Ads,Mid-Market (51-200),Retail,Tom Wilson,Lead,,,,,,,0.0,False
+L-5424,2026-04-13,Paid Ads,Mid-Market (51-200),Marketing,Maria Santos,MQL,2026-04-15,,,,,,0.0,False
+L-5425,2026-06-21,Organic Search,Startup (1-10),Marketing,Maria Santos,Lead,,,,,,,0.0,False
+L-5426,2026-05-05,LinkedIn,SMB (11-50),FinTech,Priya Patel,MQL,2026-05-07,,,,,,0.0,False
+L-5427,2026-04-04,LinkedIn,SMB (11-50),Retail,Maria Santos,Demo Completed,2026-04-06,2026-04-15,9.0,2026-04-18,,,0.0,False
+L-5428,2026-04-12,Paid Ads,SMB (11-50),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-5429,2026-04-17,LinkedIn,SMB (11-50),HealthTech,Priya Patel,Demo Completed,2026-04-19,2026-04-30,11.0,2026-05-03,,,0.0,False
+L-5430,2026-04-09,LinkedIn,Startup (1-10),Retail,Tom Wilson,Lead,,,,,,,0.0,False
+L-5431,2026-05-01,LinkedIn,SMB (11-50),FinTech,Alex Thompson,Demo Completed,2026-05-04,2026-05-18,14.0,2026-05-19,,,0.0,False
+L-5432,2026-04-05,Paid Ads,Enterprise (200+),Retail,Alex Thompson,Lead,,,,,,,0.0,False
+L-5433,2026-05-01,Organic Search,Mid-Market (51-200),Retail,James Chen,Closed Lost,2026-05-04,2026-05-06,2.0,2026-05-13,2026-05-20,,0.0,False
+L-5434,2026-05-10,Organic Search,Startup (1-10),Retail,Priya Patel,Lead,,,,,,,0.0,False
+L-5435,2026-05-17,Paid Ads,Mid-Market (51-200),Logistics,Maria Santos,MQL,2026-05-18,,,,,,0.0,False
+L-5436,2026-04-12,Paid Ads,Mid-Market (51-200),Logistics,James Chen,Lead,,,,,,,0.0,False
+L-5437,2026-05-31,Organic Search,Startup (1-10),HealthTech,Tom Wilson,Demo Completed,2026-06-02,2026-06-03,1.0,2026-06-05,,,0.0,False
+L-5438,2026-04-11,Referral,Mid-Market (51-200),HealthTech,Maria Santos,Closed Lost,2026-04-13,2026-04-18,5.0,2026-04-19,2026-04-24,,0.0,False
+L-5439,2026-06-27,LinkedIn,Enterprise (200+),FinTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5440,2026-04-22,Organic Search,Mid-Market (51-200),Logistics,Tom Wilson,Closed Lost,2026-04-25,2026-05-04,9.0,2026-05-07,2026-05-12,,0.0,False
+L-5441,2026-05-06,LinkedIn,Mid-Market (51-200),Retail,James Chen,Lead,,,,,,,0.0,False
+L-5442,2026-04-28,Paid Ads,Enterprise (200+),HealthTech,Maria Santos,Closed Lost,2026-04-29,2026-05-05,6.0,2026-05-07,2026-05-11,,0.0,False
+L-5443,2026-06-03,Organic Search,Startup (1-10),Retail,Maria Santos,Lead,,,,,,,0.0,False
+L-5444,2026-05-15,Paid Ads,SMB (11-50),Retail,Alex Thompson,Lead,,,,,,,0.0,False
+L-5445,2026-05-01,LinkedIn,Startup (1-10),FinTech,Priya Patel,MQL,2026-05-04,,,,,,0.0,False
+L-5446,2026-05-17,Webinar,Mid-Market (51-200),HealthTech,Tom Wilson,Demo Completed,2026-05-20,2026-05-25,5.0,2026-05-26,,,0.0,False
+L-5447,2026-06-08,Paid Ads,Enterprise (200+),FinTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5448,2026-05-26,Organic Search,Startup (1-10),Retail,Maria Santos,Lead,,,,,,,0.0,False
+L-5449,2026-04-11,Paid Ads,Enterprise (200+),Retail,Maria Santos,Closed Lost,2026-04-12,2026-04-15,3.0,2026-04-20,2026-04-25,,0.0,False
+L-5450,2026-05-04,Organic Search,Enterprise (200+),HealthTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5451,2026-04-07,Organic Search,Mid-Market (51-200),EdTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5452,2026-06-04,Referral,SMB (11-50),EdTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5453,2026-05-03,Organic Search,Startup (1-10),EdTech,Tom Wilson,Demo Booked,2026-05-06,2026-05-10,4.0,,,,0.0,False
+L-5454,2026-04-28,Organic Search,Mid-Market (51-200),Retail,Tom Wilson,Lead,,,,,,,0.0,False
+L-5455,2026-06-20,Organic Search,SMB (11-50),EdTech,Priya Patel,MQL,2026-06-21,,,,,,0.0,False
+L-5456,2026-04-25,Cold Outreach,SMB (11-50),FinTech,James Chen,Lead,,,,,,,0.0,False
+L-5457,2026-05-28,Paid Ads,SMB (11-50),Marketing,Alex Thompson,Lead,,,,,,,0.0,False
+L-5458,2026-04-26,Referral,SMB (11-50),Marketing,Tom Wilson,MQL,2026-04-27,,,,,,0.0,False
+L-5459,2026-05-29,Organic Search,Startup (1-10),HealthTech,Maria Santos,Closed Lost,2026-06-01,2026-06-13,12.0,2026-06-14,2026-06-18,,0.0,False
+L-5460,2026-04-24,Organic Search,Startup (1-10),Logistics,James Chen,Lead,,,,,,,0.0,False
+L-5461,2026-05-18,LinkedIn,Mid-Market (51-200),FinTech,Priya Patel,MQL,2026-05-21,,,,,,0.0,False
+L-5462,2026-04-24,Paid Ads,SMB (11-50),FinTech,Alex Thompson,MQL,2026-04-27,,,,,,0.0,False
+L-5463,2026-04-14,Paid Ads,Startup (1-10),Logistics,Tom Wilson,Demo Booked,2026-04-15,2026-04-18,3.0,,,,0.0,False
+L-5464,2026-05-23,Referral,Mid-Market (51-200),EdTech,James Chen,Demo Completed,2026-05-24,2026-06-06,13.0,2026-06-12,,,0.0,False
+L-5465,2026-06-15,Organic Search,SMB (11-50),HealthTech,James Chen,Demo Completed,2026-06-16,2026-06-20,4.0,2026-06-21,,,0.0,False
+L-5466,2026-04-10,Paid Ads,Mid-Market (51-200),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-5467,2026-05-01,Organic Search,SMB (11-50),EdTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5468,2026-04-14,Organic Search,Mid-Market (51-200),HealthTech,Priya Patel,Demo Booked,2026-04-17,2026-04-23,6.0,,,,0.0,False
+L-5469,2026-05-21,Referral,Enterprise (200+),Retail,Tom Wilson,Demo Completed,2026-05-24,2026-05-29,5.0,2026-06-04,,,0.0,False
+L-5470,2026-04-05,Cold Outreach,Startup (1-10),Retail,Maria Santos,MQL,2026-04-08,,,,,,0.0,False
+L-5471,2026-05-22,LinkedIn,Mid-Market (51-200),Marketing,Alex Thompson,MQL,2026-05-23,,,,,,0.0,False
+L-5472,2026-06-15,Paid Ads,Startup (1-10),FinTech,Priya Patel,MQL,2026-06-16,,,,,,0.0,False
+L-5473,2026-06-01,Organic Search,Mid-Market (51-200),Logistics,Alex Thompson,Lead,,,,,,,0.0,False
+L-5474,2026-06-01,Paid Ads,Mid-Market (51-200),HealthTech,James Chen,MQL,2026-06-02,,,,,,0.0,False
+L-5475,2026-06-25,Referral,Startup (1-10),Logistics,James Chen,Lead,,,,,,,0.0,False
+L-5476,2026-05-03,Organic Search,Startup (1-10),Marketing,Tom Wilson,Closed Lost,2026-05-05,2026-05-15,10.0,2026-05-19,2026-05-24,,0.0,False
+L-5477,2026-05-25,Paid Ads,Enterprise (200+),Logistics,Alex Thompson,Lead,,,,,,,0.0,False
+L-5478,2026-06-10,LinkedIn,SMB (11-50),Retail,Maria Santos,Demo Booked,2026-06-13,2026-06-24,11.0,,,,0.0,False
+L-5479,2026-06-25,Organic Search,Startup (1-10),FinTech,James Chen,MQL,2026-06-27,,,,,,0.0,False
+L-5480,2026-06-22,Organic Search,Startup (1-10),HealthTech,Alex Thompson,MQL,2026-06-23,,,,,,0.0,False
+L-5481,2026-06-28,Paid Ads,Mid-Market (51-200),Retail,Priya Patel,MQL,2026-06-30,,,,,,0.0,False
+L-5482,2026-05-20,Referral,SMB (11-50),Retail,Priya Patel,Closed Won,2026-05-22,2026-06-03,12.0,2026-06-05,2026-06-08,2026-06-21,8650.05,False
+L-5483,2026-06-25,Referral,Startup (1-10),FinTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5484,2026-04-17,LinkedIn,Startup (1-10),EdTech,James Chen,Closed Lost,2026-04-18,2026-04-24,6.0,2026-05-01,2026-05-07,,0.0,False
+L-5485,2026-04-16,Cold Outreach,Startup (1-10),Marketing,Alex Thompson,Lead,,,,,,,0.0,False
+L-5486,2026-05-01,Referral,Startup (1-10),FinTech,Alex Thompson,Demo Completed,2026-05-02,2026-05-16,14.0,2026-05-18,,,0.0,False
+L-5487,2026-06-07,Paid Ads,Startup (1-10),Marketing,Priya Patel,MQL,2026-06-08,,,,,,0.0,False
+L-5488,2026-05-25,Referral,Enterprise (200+),HealthTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5489,2026-06-17,Paid Ads,SMB (11-50),EdTech,James Chen,Demo Completed,2026-06-20,2026-06-24,4.0,2026-06-30,,,0.0,False
+L-5490,2026-04-02,Cold Outreach,SMB (11-50),Retail,Tom Wilson,MQL,2026-04-03,,,,,,0.0,False
+L-5491,2026-06-04,Referral,SMB (11-50),EdTech,Alex Thompson,Demo Completed,2026-06-06,2026-06-17,11.0,2026-06-24,,,0.0,False
+L-5492,2026-06-22,Referral,Mid-Market (51-200),Retail,Tom Wilson,MQL,2026-06-25,,,,,,0.0,False
+L-5493,2026-06-28,Referral,Enterprise (200+),HealthTech,Tom Wilson,MQL,2026-06-29,,,,,,0.0,False
+L-5494,2026-05-13,Cold Outreach,SMB (11-50),Marketing,Maria Santos,Closed Lost,2026-05-16,2026-05-24,8.0,2026-05-29,2026-06-02,,0.0,False
+L-5495,2026-06-18,Paid Ads,SMB (11-50),Retail,Alex Thompson,Lead,,,,,,,0.0,False
+L-5496,2026-04-14,Webinar,Enterprise (200+),HealthTech,James Chen,MQL,2026-04-15,,,,,,0.0,False
+L-5497,2026-04-29,Paid Ads,Startup (1-10),Retail,Priya Patel,MQL,2026-04-30,,,,,,0.0,False
+L-5498,2026-04-09,Organic Search,Mid-Market (51-200),Marketing,Tom Wilson,Lead,,,,,,,0.0,False
+L-5499,2026-04-01,Cold Outreach,Enterprise (200+),EdTech,Alex Thompson,MQL,2026-04-02,,,,,,0.0,False
+L-5500,2026-06-23,Organic Search,SMB (11-50),Retail,Maria Santos,Lead,,,,,,,0.0,False
+L-5501,2026-05-19,LinkedIn,SMB (11-50),Retail,Priya Patel,MQL,2026-05-21,,,,,,0.0,False
+L-5502,2026-06-22,LinkedIn,Startup (1-10),Logistics,James Chen,Lead,,,,,,,0.0,False
+L-5503,2026-06-23,Paid Ads,Mid-Market (51-200),HealthTech,James Chen,Lead,,,,,,,0.0,False
+L-5504,2026-05-06,Organic Search,Mid-Market (51-200),FinTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5505,2026-04-13,Organic Search,Startup (1-10),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-5506,2026-05-14,Referral,Startup (1-10),Logistics,James Chen,Demo Booked,2026-05-15,2026-05-29,14.0,,,,0.0,False
+L-5507,2026-05-03,LinkedIn,SMB (11-50),EdTech,Priya Patel,Demo Booked,2026-05-06,2026-05-17,11.0,,,,0.0,False
+L-5508,2026-05-25,Paid Ads,Startup (1-10),Retail,James Chen,Lead,,,,,,,0.0,False
+L-5509,2026-05-25,Paid Ads,SMB (11-50),Logistics,Maria Santos,Demo Booked,2026-05-28,2026-05-30,2.0,,,,0.0,False
+L-5510,2026-04-19,Paid Ads,SMB (11-50),HealthTech,Alex Thompson,MQL,2026-04-21,,,,,,0.0,False
+L-5511,2026-04-29,Paid Ads,SMB (11-50),Logistics,Alex Thompson,Lead,,,,,,,0.0,False
+L-5512,2026-04-08,Organic Search,Mid-Market (51-200),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-5513,2026-04-17,Paid Ads,Mid-Market (51-200),EdTech,Maria Santos,Demo Booked,2026-04-18,2026-04-23,5.0,,,,0.0,False
+L-5514,2026-04-13,Paid Ads,SMB (11-50),EdTech,Maria Santos,Demo Booked,2026-04-16,2026-04-22,6.0,,,,0.0,False
+L-5515,2026-06-21,Referral,Startup (1-10),HealthTech,Maria Santos,Demo Booked,2026-06-22,2026-06-30,8.0,,,,0.0,False
+L-5516,2026-06-21,Paid Ads,Startup (1-10),Logistics,Maria Santos,Demo Completed,2026-06-22,2026-06-24,2.0,2026-06-25,,,0.0,False
+L-5517,2026-05-21,Paid Ads,Mid-Market (51-200),EdTech,James Chen,MQL,2026-05-22,,,,,,0.0,False
+L-5518,2026-04-25,Paid Ads,SMB (11-50),Retail,Maria Santos,Lead,,,,,,,0.0,False
+L-5519,2026-04-24,Organic Search,SMB (11-50),FinTech,Maria Santos,MQL,2026-04-25,,,,,,0.0,False
+L-5520,2026-04-14,Webinar,Startup (1-10),EdTech,Maria Santos,Demo Completed,2026-04-17,2026-04-21,4.0,2026-04-23,,,0.0,False
+L-5521,2026-05-28,LinkedIn,SMB (11-50),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-5522,2026-05-02,LinkedIn,Mid-Market (51-200),Retail,Tom Wilson,MQL,2026-05-03,,,,,,0.0,False
+L-5523,2026-04-06,Webinar,SMB (11-50),HealthTech,James Chen,Demo Completed,2026-04-09,2026-04-11,2.0,2026-04-14,,,0.0,False
+L-5524,2026-05-29,Paid Ads,Startup (1-10),EdTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5525,2026-05-20,Organic Search,Mid-Market (51-200),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-5526,2026-04-28,Cold Outreach,Mid-Market (51-200),Marketing,James Chen,Lead,,,,,,,0.0,False
+L-5527,2026-04-18,Webinar,Mid-Market (51-200),HealthTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5528,2026-04-30,Paid Ads,SMB (11-50),Marketing,Alex Thompson,Lead,,,,,,,0.0,False
+L-5529,2026-06-13,Organic Search,Startup (1-10),HealthTech,Tom Wilson,Demo Booked,2026-06-14,2026-06-22,8.0,,,,0.0,False
+L-5530,2026-06-13,LinkedIn,SMB (11-50),HealthTech,Alex Thompson,MQL,2026-06-15,,,,,,0.0,False
+L-5531,2026-04-15,Cold Outreach,Mid-Market (51-200),FinTech,James Chen,Lead,,,,,,,0.0,False
+L-5532,2026-04-03,Referral,Enterprise (200+),Marketing,Tom Wilson,Demo Completed,2026-04-04,2026-04-10,6.0,2026-04-16,,,0.0,False
+L-5533,2026-06-17,Organic Search,Startup (1-10),Retail,James Chen,Demo Completed,2026-06-18,2026-06-29,11.0,2026-06-30,,,0.0,False
+L-5534,2026-05-16,Paid Ads,Mid-Market (51-200),Logistics,Priya Patel,Demo Completed,2026-05-18,2026-05-25,7.0,2026-06-01,,,0.0,False
+L-5535,2026-06-28,Organic Search,SMB (11-50),HealthTech,Priya Patel,MQL,2026-06-30,,,,,,0.0,False
+L-5536,2026-05-08,Paid Ads,SMB (11-50),EdTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5537,2026-05-08,Referral,Mid-Market (51-200),EdTech,Priya Patel,MQL,2026-05-11,,,,,,0.0,False
+L-5538,2026-04-13,Organic Search,SMB (11-50),Logistics,James Chen,Lead,,,,,,,0.0,False
+L-5539,2026-05-06,Cold Outreach,Startup (1-10),HealthTech,Tom Wilson,MQL,2026-05-09,,,,,,0.0,False
+L-5540,2026-05-20,Paid Ads,Startup (1-10),Marketing,Priya Patel,Closed Won,2026-05-21,2026-05-26,5.0,2026-05-28,2026-06-03,2026-06-10,7027.91,False
+L-5541,2026-05-24,Webinar,SMB (11-50),Marketing,Alex Thompson,Closed Lost,2026-05-27,2026-06-06,10.0,2026-06-13,2026-06-17,,0.0,False
+L-5542,2026-04-27,Organic Search,SMB (11-50),EdTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5543,2026-05-15,Paid Ads,Enterprise (200+),Logistics,Maria Santos,Demo Booked,2026-05-18,2026-05-31,13.0,,,,0.0,False
+L-5544,2026-04-10,Organic Search,Mid-Market (51-200),FinTech,Alex Thompson,Demo Booked,2026-04-11,2026-04-13,2.0,,,,0.0,False
+L-5545,2026-05-12,Paid Ads,Enterprise (200+),Retail,Maria Santos,Lead,,,,,,,0.0,False
+L-5546,2026-05-04,Paid Ads,Mid-Market (51-200),HealthTech,Maria Santos,Demo Completed,2026-05-07,2026-05-14,7.0,2026-05-17,,,0.0,False
+L-5547,2026-05-09,Cold Outreach,Startup (1-10),HealthTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5548,2026-04-02,Paid Ads,Startup (1-10),Marketing,Maria Santos,MQL,2026-04-04,,,,,,0.0,False
+L-5549,2026-05-19,Webinar,Startup (1-10),EdTech,Maria Santos,Demo Completed,2026-05-21,2026-05-22,1.0,2026-05-25,,,0.0,False
+L-5550,2026-04-30,Referral,SMB (11-50),Logistics,Priya Patel,Demo Completed,2026-05-03,2026-05-14,11.0,2026-05-21,,,0.0,False
+L-5551,2026-04-29,LinkedIn,Enterprise (200+),Marketing,Alex Thompson,Demo Completed,2026-04-30,2026-05-05,5.0,2026-05-10,,,0.0,False
+L-5552,2026-06-11,Organic Search,Mid-Market (51-200),FinTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5553,2026-06-18,Organic Search,SMB (11-50),EdTech,Priya Patel,Demo Booked,2026-06-19,2026-06-29,10.0,,,,0.0,False
+L-5554,2026-05-11,Paid Ads,Mid-Market (51-200),HealthTech,Alex Thompson,Closed Lost,2026-05-12,2026-05-19,7.0,2026-05-21,2026-05-22,,0.0,False
+L-5555,2026-05-12,Organic Search,Mid-Market (51-200),FinTech,Alex Thompson,Closed Lost,2026-05-14,2026-05-23,9.0,2026-05-26,2026-05-28,,0.0,False
+L-5556,2026-05-29,Organic Search,Mid-Market (51-200),Logistics,Tom Wilson,MQL,2026-05-31,,,,,,0.0,False
+L-5557,2026-05-30,Paid Ads,Mid-Market (51-200),Logistics,Alex Thompson,MQL,2026-06-02,,,,,,0.0,False
+L-5558,2026-04-26,Paid Ads,SMB (11-50),HealthTech,Maria Santos,MQL,2026-04-29,,,,,,0.0,False
+L-5559,2026-04-07,Webinar,Startup (1-10),Marketing,Alex Thompson,Closed Won,2026-04-10,2026-04-11,1.0,2026-04-15,2026-04-20,2026-05-13,3441.59,False
+L-5560,2026-05-30,Paid Ads,Startup (1-10),Logistics,Maria Santos,Lead,,,,,,,0.0,False
+L-5561,2026-05-10,Organic Search,SMB (11-50),HealthTech,Alex Thompson,Closed Lost,2026-05-11,2026-05-23,12.0,2026-05-30,2026-06-03,,0.0,False
+L-5562,2026-05-26,Paid Ads,Mid-Market (51-200),EdTech,James Chen,Lead,,,,,,,0.0,False
+L-5563,2026-05-31,Paid Ads,SMB (11-50),Logistics,Priya Patel,Demo Completed,2026-06-01,2026-06-05,4.0,2026-06-07,,,0.0,False
+L-5564,2026-04-18,Referral,SMB (11-50),HealthTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5565,2026-05-24,LinkedIn,SMB (11-50),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-5566,2026-05-18,LinkedIn,SMB (11-50),Logistics,Tom Wilson,MQL,2026-05-21,,,,,,0.0,False
+L-5567,2026-05-19,Webinar,Startup (1-10),Marketing,Tom Wilson,Demo Completed,2026-05-20,2026-05-26,6.0,2026-05-27,,,0.0,False
+L-5568,2026-05-26,Paid Ads,SMB (11-50),FinTech,Priya Patel,Closed Lost,2026-05-28,2026-06-05,8.0,2026-06-06,2026-06-11,,0.0,False
+L-5569,2026-06-20,LinkedIn,Enterprise (200+),EdTech,James Chen,Lead,,,,,,,0.0,False
+L-5570,2026-06-10,Paid Ads,Startup (1-10),Logistics,James Chen,MQL,2026-06-11,,,,,,0.0,False
+L-5571,2026-05-30,Cold Outreach,SMB (11-50),Retail,Priya Patel,MQL,2026-05-31,,,,,,0.0,False
+L-5572,2026-05-02,Webinar,Startup (1-10),FinTech,James Chen,MQL,2026-05-04,,,,,,0.0,False
+L-5573,2026-05-25,Paid Ads,Mid-Market (51-200),HealthTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5574,2026-04-25,Referral,Mid-Market (51-200),FinTech,James Chen,MQL,2026-04-27,,,,,,0.0,False
+L-5575,2026-05-16,Referral,Startup (1-10),HealthTech,Tom Wilson,MQL,2026-05-17,,,,,,0.0,False
+L-5576,2026-05-23,Referral,Startup (1-10),FinTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5577,2026-05-23,Organic Search,Startup (1-10),Marketing,Priya Patel,Demo Completed,2026-05-24,2026-05-28,4.0,2026-05-31,,,0.0,False
+L-5578,2026-06-21,Paid Ads,SMB (11-50),Logistics,Alex Thompson,Demo Booked,2026-06-24,2026-06-27,3.0,,,,0.0,False
+L-5579,2026-05-04,Referral,Startup (1-10),Retail,Maria Santos,MQL,2026-05-05,,,,,,0.0,False
+L-5580,2026-06-26,Organic Search,SMB (11-50),Retail,James Chen,Lead,,,,,,,0.0,False
+L-5581,2026-06-25,Paid Ads,Startup (1-10),Retail,Maria Santos,Lead,,,,,,,0.0,False
+L-5582,2026-06-28,Paid Ads,Startup (1-10),Logistics,Tom Wilson,MQL,2026-06-30,,,,,,0.0,False
+L-5583,2026-04-21,Paid Ads,SMB (11-50),Marketing,Tom Wilson,Lead,,,,,,,0.0,False
+L-5584,2026-05-26,Webinar,Startup (1-10),Logistics,Tom Wilson,Demo Completed,2026-05-27,2026-06-04,8.0,2026-06-10,,,0.0,False
+L-5585,2026-06-10,Paid Ads,Mid-Market (51-200),Retail,Maria Santos,Demo Completed,2026-06-13,2026-06-20,7.0,2026-06-27,,,0.0,False
+L-5586,2026-05-12,LinkedIn,Mid-Market (51-200),FinTech,James Chen,MQL,2026-05-15,,,,,,0.0,False
+L-5587,2026-04-22,Paid Ads,Startup (1-10),HealthTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5588,2026-06-19,Paid Ads,Startup (1-10),Marketing,Maria Santos,MQL,2026-06-21,,,,,,0.0,False
+L-5589,2026-05-12,Organic Search,Mid-Market (51-200),Marketing,James Chen,Lead,,,,,,,0.0,False
+L-5590,2026-05-20,Webinar,SMB (11-50),Logistics,Tom Wilson,Demo Booked,2026-05-23,2026-05-27,4.0,,,,0.0,False
+L-5591,2026-05-17,Organic Search,Startup (1-10),HealthTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5592,2026-04-21,Paid Ads,Startup (1-10),EdTech,James Chen,Lead,,,,,,,0.0,False
+L-5593,2026-04-28,Paid Ads,Startup (1-10),FinTech,Maria Santos,Closed Lost,2026-05-01,2026-05-12,11.0,2026-05-15,2026-05-16,,0.0,False
+L-5594,2026-05-05,Paid Ads,Mid-Market (51-200),FinTech,Alex Thompson,Closed Lost,2026-05-06,2026-05-12,6.0,2026-05-13,2026-05-15,,0.0,False
+L-5595,2026-06-22,Referral,SMB (11-50),Marketing,Maria Santos,MQL,2026-06-24,,,,,,0.0,False
+L-5596,2026-04-28,Paid Ads,Startup (1-10),Retail,James Chen,Lead,,,,,,,0.0,False
+L-5597,2026-04-17,Paid Ads,SMB (11-50),HealthTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5598,2026-05-08,Paid Ads,SMB (11-50),Retail,Alex Thompson,Demo Completed,2026-05-09,2026-05-18,9.0,2026-05-22,,,0.0,False
+L-5599,2026-06-24,Cold Outreach,Mid-Market (51-200),Logistics,Maria Santos,MQL,2026-06-26,,,,,,0.0,False
+L-5600,2026-04-14,Paid Ads,Startup (1-10),HealthTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5601,2026-06-02,Organic Search,SMB (11-50),Logistics,Priya Patel,Demo Completed,2026-06-04,2026-06-17,13.0,2026-06-22,,,0.0,False
+L-5602,2026-06-17,Organic Search,Startup (1-10),Logistics,Priya Patel,Demo Booked,2026-06-19,2026-06-28,9.0,,,,0.0,False
+L-5603,2026-05-23,Cold Outreach,Mid-Market (51-200),HealthTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5604,2026-06-21,Organic Search,SMB (11-50),FinTech,Priya Patel,Demo Booked,2026-06-22,2026-06-25,3.0,,,,0.0,False
+L-5605,2026-04-22,LinkedIn,Startup (1-10),HealthTech,James Chen,MQL,2026-04-23,,,,,,0.0,False
+L-5606,2026-04-01,Paid Ads,SMB (11-50),EdTech,James Chen,Lead,,,,,,,0.0,False
+L-5607,2026-04-18,Organic Search,SMB (11-50),FinTech,Maria Santos,Demo Completed,2026-04-19,2026-05-02,13.0,2026-05-08,,,0.0,False
+L-5608,2026-04-17,Paid Ads,SMB (11-50),HealthTech,James Chen,Demo Completed,2026-04-20,2026-05-04,14.0,2026-05-07,,,0.0,False
+L-5609,2026-05-31,LinkedIn,Mid-Market (51-200),EdTech,Priya Patel,Demo Booked,2026-06-02,2026-06-11,9.0,,,,0.0,False
+L-5610,2026-06-14,Paid Ads,Enterprise (200+),Marketing,Priya Patel,MQL,2026-06-15,,,,,,0.0,False
+L-5611,2026-04-27,Cold Outreach,Enterprise (200+),HealthTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5612,2026-04-02,Cold Outreach,Startup (1-10),FinTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5613,2026-04-01,Organic Search,Enterprise (200+),HealthTech,Tom Wilson,Closed Won,2026-04-02,2026-04-03,1.0,2026-04-06,2026-04-10,2026-04-22,42273.79,False
+L-5614,2026-05-03,Paid Ads,Enterprise (200+),FinTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5615,2026-04-20,Organic Search,SMB (11-50),Marketing,Priya Patel,Demo Completed,2026-04-23,2026-05-06,13.0,2026-05-07,,,0.0,False
+L-5616,2026-06-16,LinkedIn,Mid-Market (51-200),FinTech,Maria Santos,Demo Completed,2026-06-18,2026-06-22,4.0,2026-06-25,,,0.0,False
+L-5617,2026-05-03,Paid Ads,Enterprise (200+),Retail,Priya Patel,Demo Booked,2026-05-06,2026-05-10,4.0,,,,0.0,False
+L-5618,2026-05-04,Cold Outreach,Startup (1-10),EdTech,Tom Wilson,Closed Lost,2026-05-06,2026-05-11,5.0,2026-05-13,2026-05-20,,0.0,False
+L-5619,2026-06-03,Paid Ads,SMB (11-50),HealthTech,Alex Thompson,MQL,2026-06-04,,,,,,0.0,False
+L-5620,2026-04-06,Paid Ads,SMB (11-50),EdTech,Tom Wilson,MQL,2026-04-07,,,,,,0.0,False
+L-5621,2026-05-12,Cold Outreach,Mid-Market (51-200),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-5622,2026-05-15,Referral,Mid-Market (51-200),FinTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5623,2026-04-13,Paid Ads,SMB (11-50),HealthTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5624,2026-04-19,Paid Ads,Startup (1-10),HealthTech,Maria Santos,MQL,2026-04-22,,,,,,0.0,False
+L-5625,2026-06-22,Organic Search,Mid-Market (51-200),Marketing,Priya Patel,MQL,2026-06-23,,,,,,0.0,False
+L-5626,2026-06-07,LinkedIn,Startup (1-10),HealthTech,Alex Thompson,Demo Booked,2026-06-10,2026-06-24,14.0,,,,0.0,False
+L-5627,2026-06-19,Cold Outreach,Startup (1-10),HealthTech,Maria Santos,MQL,2026-06-21,,,,,,0.0,False
+L-5628,2026-06-28,Paid Ads,SMB (11-50),FinTech,Maria Santos,MQL,2026-06-29,,,,,,0.0,False
+L-5629,2026-06-11,Webinar,Enterprise (200+),Retail,Tom Wilson,Demo Booked,2026-06-13,2026-06-24,11.0,,,,0.0,False
+L-5630,2026-04-30,Paid Ads,Enterprise (200+),Logistics,Tom Wilson,MQL,2026-05-02,,,,,,0.0,False
+L-5631,2026-06-16,Referral,SMB (11-50),Marketing,Maria Santos,Demo Booked,2026-06-17,2026-06-27,10.0,,,,0.0,False
+L-5632,2026-06-28,Organic Search,Enterprise (200+),Marketing,Alex Thompson,MQL,2026-06-30,,,,,,0.0,False
+L-5633,2026-05-29,Referral,Mid-Market (51-200),Marketing,Priya Patel,Closed Lost,2026-06-01,2026-06-05,4.0,2026-06-12,2026-06-13,,0.0,False
+L-5634,2026-04-05,Referral,Enterprise (200+),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-5635,2026-04-05,Paid Ads,Mid-Market (51-200),Retail,James Chen,Lead,,,,,,,0.0,False
+L-5636,2026-04-04,LinkedIn,SMB (11-50),HealthTech,Maria Santos,Closed Lost,2026-04-05,2026-04-14,9.0,2026-04-16,2026-04-19,,0.0,False
+L-5637,2026-04-23,Organic Search,Startup (1-10),Marketing,Tom Wilson,Closed Won,2026-04-25,2026-05-09,14.0,2026-05-13,2026-05-15,2026-06-01,4021.66,False
+L-5638,2026-04-03,Paid Ads,Mid-Market (51-200),Logistics,Tom Wilson,Lead,,,,,,,0.0,False
+L-5639,2026-04-25,Webinar,Startup (1-10),FinTech,Maria Santos,Closed Lost,2026-04-27,2026-05-04,7.0,2026-05-08,2026-05-09,,0.0,False
+L-5640,2026-04-18,Organic Search,SMB (11-50),Marketing,Tom Wilson,Closed Won,2026-04-21,2026-04-30,9.0,2026-05-06,2026-05-11,2026-05-31,11757.23,False
+L-5641,2026-05-20,Webinar,Startup (1-10),FinTech,Priya Patel,Demo Completed,2026-05-23,2026-05-25,2.0,2026-05-30,,,0.0,False
+L-5642,2026-04-27,Organic Search,Mid-Market (51-200),Marketing,James Chen,Lead,,,,,,,0.0,False
+L-5643,2026-04-18,Paid Ads,Startup (1-10),Retail,Maria Santos,MQL,2026-04-20,,,,,,0.0,False
+L-5644,2026-04-20,LinkedIn,Startup (1-10),HealthTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5645,2026-04-23,Paid Ads,Startup (1-10),HealthTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5646,2026-06-02,Webinar,SMB (11-50),Retail,Priya Patel,Lead,,,,,,,0.0,False
+L-5647,2026-06-08,Paid Ads,Startup (1-10),Marketing,James Chen,MQL,2026-06-10,,,,,,0.0,False
+L-5648,2026-06-29,LinkedIn,Mid-Market (51-200),FinTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5649,2026-06-20,Organic Search,Startup (1-10),Logistics,James Chen,Demo Completed,2026-06-21,2026-06-26,5.0,2026-06-27,,,0.0,False
+L-5650,2026-05-20,LinkedIn,Mid-Market (51-200),EdTech,James Chen,Demo Completed,2026-05-21,2026-06-04,14.0,2026-06-08,,,0.0,False
+L-5651,2026-06-19,Organic Search,Mid-Market (51-200),Logistics,Tom Wilson,MQL,2026-06-20,,,,,,0.0,False
+L-5652,2026-06-07,Organic Search,Mid-Market (51-200),EdTech,James Chen,Lead,,,,,,,0.0,False
+L-5653,2026-04-04,Paid Ads,SMB (11-50),FinTech,Alex Thompson,MQL,2026-04-07,,,,,,0.0,False
+L-5654,2026-05-27,Organic Search,Enterprise (200+),Logistics,Priya Patel,MQL,2026-05-29,,,,,,0.0,False
+L-5655,2026-06-16,Organic Search,Mid-Market (51-200),HealthTech,Alex Thompson,MQL,2026-06-19,,,,,,0.0,False
+L-5656,2026-05-24,Organic Search,SMB (11-50),Retail,Tom Wilson,Demo Completed,2026-05-25,2026-06-08,14.0,2026-06-15,,,0.0,False
+L-5657,2026-06-28,Organic Search,Mid-Market (51-200),EdTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5658,2026-06-04,LinkedIn,Enterprise (200+),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-5659,2026-05-05,Organic Search,Mid-Market (51-200),FinTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5660,2026-06-07,LinkedIn,Enterprise (200+),FinTech,Alex Thompson,Demo Completed,2026-06-10,2026-06-22,12.0,2026-06-27,,,0.0,False
+L-5661,2026-06-19,Referral,Startup (1-10),HealthTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5662,2026-06-21,Organic Search,SMB (11-50),FinTech,Maria Santos,MQL,2026-06-23,,,,,,0.0,False
+L-5663,2026-06-17,Cold Outreach,SMB (11-50),Retail,James Chen,MQL,2026-06-20,,,,,,0.0,False
+L-5664,2026-06-17,Cold Outreach,Startup (1-10),Marketing,Tom Wilson,MQL,2026-06-19,,,,,,0.0,False
+L-5665,2026-05-06,Paid Ads,SMB (11-50),Retail,James Chen,Lead,,,,,,,0.0,False
+L-5666,2026-06-13,Paid Ads,Startup (1-10),Retail,Priya Patel,MQL,2026-06-14,,,,,,0.0,False
+L-5667,2026-04-22,Organic Search,Mid-Market (51-200),HealthTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5668,2026-06-16,Cold Outreach,Startup (1-10),HealthTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5669,2026-05-28,Referral,Mid-Market (51-200),FinTech,Priya Patel,Churned,2026-05-31,2026-06-02,2.0,2026-06-07,2026-06-09,2026-06-27,43005.32,True
+L-5670,2026-04-03,Paid Ads,SMB (11-50),Marketing,James Chen,MQL,2026-04-05,,,,,,0.0,False
+L-5671,2026-04-09,Cold Outreach,SMB (11-50),Marketing,Maria Santos,Lead,,,,,,,0.0,False
+L-5672,2026-06-21,Organic Search,SMB (11-50),Retail,Alex Thompson,Lead,,,,,,,0.0,False
+L-5673,2026-06-27,Paid Ads,Startup (1-10),Marketing,Alex Thompson,Lead,,,,,,,0.0,False
+L-5674,2026-06-25,Paid Ads,Startup (1-10),FinTech,Alex Thompson,MQL,2026-06-26,,,,,,0.0,False
+L-5675,2026-05-05,Organic Search,Mid-Market (51-200),Logistics,Priya Patel,Demo Completed,2026-05-06,2026-05-12,6.0,2026-05-17,,,0.0,False
+L-5676,2026-04-26,Cold Outreach,Startup (1-10),EdTech,Maria Santos,MQL,2026-04-28,,,,,,0.0,False
+L-5677,2026-04-13,Paid Ads,Mid-Market (51-200),Marketing,Tom Wilson,Demo Booked,2026-04-16,2026-04-28,12.0,,,,0.0,False
+L-5678,2026-06-30,Referral,Startup (1-10),HealthTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5679,2026-04-20,Organic Search,Enterprise (200+),EdTech,James Chen,Demo Completed,2026-04-23,2026-04-25,2.0,2026-04-30,,,0.0,False
+L-5680,2026-06-16,Paid Ads,Startup (1-10),Logistics,Alex Thompson,MQL,2026-06-17,,,,,,0.0,False
+L-5681,2026-04-22,Webinar,SMB (11-50),Logistics,Priya Patel,Closed Lost,2026-04-24,2026-04-29,5.0,2026-05-02,2026-05-03,,0.0,False
+L-5682,2026-06-29,Paid Ads,Startup (1-10),Retail,Tom Wilson,Lead,,,,,,,0.0,False
+L-5683,2026-04-12,Referral,Startup (1-10),Logistics,James Chen,MQL,2026-04-15,,,,,,0.0,False
+L-5684,2026-05-23,Organic Search,SMB (11-50),EdTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5685,2026-06-28,Cold Outreach,Startup (1-10),Retail,Priya Patel,MQL,2026-06-29,,,,,,0.0,False
+L-5686,2026-04-07,Referral,Mid-Market (51-200),FinTech,Alex Thompson,Demo Booked,2026-04-10,2026-04-16,6.0,,,,0.0,False
+L-5687,2026-05-11,Organic Search,SMB (11-50),HealthTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5688,2026-06-18,LinkedIn,Startup (1-10),Logistics,Alex Thompson,Lead,,,,,,,0.0,False
+L-5689,2026-05-09,Paid Ads,Enterprise (200+),Marketing,James Chen,Lead,,,,,,,0.0,False
+L-5690,2026-06-11,Paid Ads,Mid-Market (51-200),Retail,Alex Thompson,Demo Completed,2026-06-12,2026-06-21,9.0,2026-06-26,,,0.0,False
+L-5691,2026-05-29,LinkedIn,SMB (11-50),Marketing,Priya Patel,Lead,,,,,,,0.0,False
+L-5692,2026-06-09,Paid Ads,SMB (11-50),FinTech,Priya Patel,MQL,2026-06-11,,,,,,0.0,False
+L-5693,2026-04-19,Referral,SMB (11-50),Retail,James Chen,MQL,2026-04-21,,,,,,0.0,False
+L-5694,2026-05-09,Organic Search,Mid-Market (51-200),HealthTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5695,2026-05-04,Paid Ads,Enterprise (200+),HealthTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5696,2026-06-17,LinkedIn,Enterprise (200+),Marketing,Maria Santos,Lead,,,,,,,0.0,False
+L-5697,2026-06-15,Cold Outreach,SMB (11-50),HealthTech,Alex Thompson,Demo Completed,2026-06-16,2026-06-18,2.0,2026-06-20,,,0.0,False
+L-5698,2026-06-22,Paid Ads,Mid-Market (51-200),HealthTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5699,2026-04-21,Paid Ads,Enterprise (200+),Retail,Priya Patel,MQL,2026-04-24,,,,,,0.0,False
+L-5700,2026-05-01,Paid Ads,Enterprise (200+),EdTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5701,2026-04-26,LinkedIn,Mid-Market (51-200),Retail,James Chen,MQL,2026-04-27,,,,,,0.0,False
+L-5702,2026-06-05,LinkedIn,SMB (11-50),FinTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5703,2026-04-28,Paid Ads,Mid-Market (51-200),EdTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5704,2026-04-15,Paid Ads,Startup (1-10),FinTech,Maria Santos,MQL,2026-04-16,,,,,,0.0,False
+L-5705,2026-04-11,Paid Ads,Startup (1-10),FinTech,Maria Santos,Closed Lost,2026-04-13,2026-04-16,3.0,2026-04-17,2026-04-24,,0.0,False
+L-5706,2026-06-12,Organic Search,SMB (11-50),Marketing,Alex Thompson,Lead,,,,,,,0.0,False
+L-5707,2026-05-29,Organic Search,SMB (11-50),EdTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5708,2026-05-29,LinkedIn,Mid-Market (51-200),EdTech,Alex Thompson,Demo Completed,2026-06-01,2026-06-13,12.0,2026-06-18,,,0.0,False
+L-5709,2026-04-12,LinkedIn,Enterprise (200+),FinTech,Alex Thompson,MQL,2026-04-13,,,,,,0.0,False
+L-5710,2026-06-01,Paid Ads,SMB (11-50),FinTech,James Chen,Demo Booked,2026-06-02,2026-06-16,14.0,,,,0.0,False
+L-5711,2026-06-09,Referral,Startup (1-10),HealthTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5712,2026-05-18,Referral,Startup (1-10),HealthTech,Maria Santos,Demo Booked,2026-05-20,2026-05-31,11.0,,,,0.0,False
+L-5713,2026-06-28,Referral,SMB (11-50),EdTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5714,2026-04-15,LinkedIn,Mid-Market (51-200),EdTech,Tom Wilson,Demo Completed,2026-04-17,2026-04-30,13.0,2026-05-07,,,0.0,False
+L-5715,2026-06-26,Organic Search,Startup (1-10),HealthTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5716,2026-06-21,Paid Ads,SMB (11-50),Logistics,Maria Santos,MQL,2026-06-24,,,,,,0.0,False
+L-5717,2026-06-30,Paid Ads,Startup (1-10),EdTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5718,2026-04-20,Organic Search,SMB (11-50),EdTech,Priya Patel,MQL,2026-04-23,,,,,,0.0,False
+L-5719,2026-04-07,Webinar,Startup (1-10),Retail,Tom Wilson,MQL,2026-04-08,,,,,,0.0,False
+L-5720,2026-05-25,Webinar,Startup (1-10),Retail,Maria Santos,MQL,2026-05-27,,,,,,0.0,False
+L-5721,2026-06-11,Paid Ads,SMB (11-50),Logistics,Alex Thompson,MQL,2026-06-12,,,,,,0.0,False
+L-5722,2026-06-27,Paid Ads,Startup (1-10),Marketing,Maria Santos,MQL,2026-06-29,,,,,,0.0,False
+L-5723,2026-06-16,Paid Ads,SMB (11-50),FinTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5724,2026-05-20,LinkedIn,Startup (1-10),HealthTech,Alex Thompson,Demo Completed,2026-05-22,2026-05-27,5.0,2026-05-29,,,0.0,False
+L-5725,2026-05-29,LinkedIn,Mid-Market (51-200),EdTech,James Chen,Lead,,,,,,,0.0,False
+L-5726,2026-06-08,LinkedIn,SMB (11-50),Retail,James Chen,Lead,,,,,,,0.0,False
+L-5727,2026-06-23,Webinar,SMB (11-50),Logistics,Tom Wilson,MQL,2026-06-26,,,,,,0.0,False
+L-5728,2026-05-27,Referral,Startup (1-10),Marketing,Tom Wilson,Demo Booked,2026-05-29,2026-05-31,2.0,,,,0.0,False
+L-5729,2026-06-30,Referral,Startup (1-10),FinTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5730,2026-04-11,Paid Ads,Mid-Market (51-200),Marketing,Maria Santos,Lead,,,,,,,0.0,False
+L-5731,2026-05-18,Paid Ads,Mid-Market (51-200),FinTech,James Chen,Lead,,,,,,,0.0,False
+L-5732,2026-04-23,Paid Ads,Mid-Market (51-200),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-5733,2026-05-07,Paid Ads,Startup (1-10),EdTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5734,2026-06-12,Paid Ads,SMB (11-50),FinTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5735,2026-06-20,LinkedIn,Mid-Market (51-200),Marketing,James Chen,MQL,2026-06-22,,,,,,0.0,False
+L-5736,2026-06-19,Paid Ads,Mid-Market (51-200),HealthTech,Maria Santos,MQL,2026-06-22,,,,,,0.0,False
+L-5737,2026-05-04,Organic Search,Mid-Market (51-200),Marketing,Tom Wilson,MQL,2026-05-07,,,,,,0.0,False
+L-5738,2026-05-19,Referral,Enterprise (200+),HealthTech,James Chen,Demo Completed,2026-05-20,2026-06-02,13.0,2026-06-05,,,0.0,False
+L-5739,2026-06-10,Organic Search,Mid-Market (51-200),EdTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5740,2026-05-29,Cold Outreach,Startup (1-10),Logistics,Tom Wilson,MQL,2026-05-30,,,,,,0.0,False
+L-5741,2026-05-04,Paid Ads,SMB (11-50),HealthTech,Alex Thompson,Closed Lost,2026-05-05,2026-05-12,7.0,2026-05-15,2026-05-22,,0.0,False
+L-5742,2026-06-17,Organic Search,Startup (1-10),Logistics,James Chen,MQL,2026-06-19,,,,,,0.0,False
+L-5743,2026-04-27,Paid Ads,SMB (11-50),EdTech,James Chen,Lead,,,,,,,0.0,False
+L-5744,2026-04-20,Paid Ads,Startup (1-10),FinTech,James Chen,MQL,2026-04-23,,,,,,0.0,False
+L-5745,2026-06-02,Cold Outreach,Mid-Market (51-200),FinTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5746,2026-04-04,LinkedIn,Mid-Market (51-200),FinTech,Priya Patel,MQL,2026-04-07,,,,,,0.0,False
+L-5747,2026-06-07,Paid Ads,Mid-Market (51-200),FinTech,James Chen,Lead,,,,,,,0.0,False
+L-5748,2026-05-09,Referral,Startup (1-10),Marketing,Alex Thompson,Churned,2026-05-10,2026-05-15,5.0,2026-05-16,2026-05-21,2026-06-11,8422.25,True
+L-5749,2026-06-17,Webinar,Enterprise (200+),Marketing,Tom Wilson,Lead,,,,,,,0.0,False
+L-5750,2026-04-19,Organic Search,Startup (1-10),Retail,Alex Thompson,MQL,2026-04-20,,,,,,0.0,False
+L-5751,2026-04-06,Organic Search,Mid-Market (51-200),FinTech,Alex Thompson,Closed Lost,2026-04-07,2026-04-14,7.0,2026-04-16,2026-04-20,,0.0,False
+L-5752,2026-06-16,Webinar,Mid-Market (51-200),Retail,Tom Wilson,Demo Booked,2026-06-17,2026-06-28,11.0,,,,0.0,False
+L-5753,2026-06-28,Paid Ads,SMB (11-50),EdTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5754,2026-04-11,LinkedIn,Enterprise (200+),HealthTech,Maria Santos,Demo Completed,2026-04-12,2026-04-23,11.0,2026-04-30,,,0.0,False
+L-5755,2026-06-09,Referral,Mid-Market (51-200),Retail,Priya Patel,Demo Completed,2026-06-11,2026-06-18,7.0,2026-06-23,,,0.0,False
+L-5756,2026-06-12,Webinar,Startup (1-10),HealthTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5757,2026-06-23,Paid Ads,Mid-Market (51-200),Logistics,James Chen,MQL,2026-06-24,,,,,,0.0,False
+L-5758,2026-04-04,Referral,SMB (11-50),HealthTech,Tom Wilson,Demo Booked,2026-04-05,2026-04-14,9.0,,,,0.0,False
+L-5759,2026-04-21,Webinar,SMB (11-50),Retail,Alex Thompson,Demo Booked,2026-04-24,2026-05-05,11.0,,,,0.0,False
+L-5760,2026-06-08,Webinar,SMB (11-50),HealthTech,James Chen,MQL,2026-06-10,,,,,,0.0,False
+L-5761,2026-04-05,Organic Search,Mid-Market (51-200),EdTech,Alex Thompson,MQL,2026-04-08,,,,,,0.0,False
+L-5762,2026-06-15,Referral,Startup (1-10),Logistics,James Chen,Lead,,,,,,,0.0,False
+L-5763,2026-05-03,Cold Outreach,Mid-Market (51-200),Retail,Maria Santos,Lead,,,,,,,0.0,False
+L-5764,2026-04-05,LinkedIn,SMB (11-50),FinTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5765,2026-04-22,LinkedIn,Mid-Market (51-200),Logistics,James Chen,Lead,,,,,,,0.0,False
+L-5766,2026-06-06,LinkedIn,Startup (1-10),FinTech,Tom Wilson,MQL,2026-06-08,,,,,,0.0,False
+L-5767,2026-04-30,LinkedIn,SMB (11-50),Retail,Priya Patel,MQL,2026-05-02,,,,,,0.0,False
+L-5768,2026-04-22,Referral,Startup (1-10),EdTech,Maria Santos,Demo Booked,2026-04-25,2026-05-05,10.0,,,,0.0,False
+L-5769,2026-05-08,Referral,Startup (1-10),Retail,Tom Wilson,Closed Lost,2026-05-11,2026-05-21,10.0,2026-05-25,2026-05-27,,0.0,False
+L-5770,2026-05-03,Referral,SMB (11-50),Marketing,Tom Wilson,Lead,,,,,,,0.0,False
+L-5771,2026-06-01,Referral,Mid-Market (51-200),FinTech,Alex Thompson,MQL,2026-06-02,,,,,,0.0,False
+L-5772,2026-06-09,Organic Search,SMB (11-50),EdTech,James Chen,Lead,,,,,,,0.0,False
+L-5773,2026-05-22,Organic Search,SMB (11-50),Marketing,Priya Patel,Lead,,,,,,,0.0,False
+L-5774,2026-06-13,Webinar,Mid-Market (51-200),HealthTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5775,2026-05-26,Cold Outreach,SMB (11-50),HealthTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5776,2026-05-07,Referral,SMB (11-50),Retail,Priya Patel,Demo Completed,2026-05-08,2026-05-16,8.0,2026-05-17,,,0.0,False
+L-5777,2026-05-20,Paid Ads,Mid-Market (51-200),HealthTech,Alex Thompson,Closed Lost,2026-05-23,2026-05-27,4.0,2026-06-02,2026-06-04,,0.0,False
+L-5778,2026-06-19,Organic Search,SMB (11-50),HealthTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5779,2026-05-16,Webinar,Mid-Market (51-200),EdTech,Alex Thompson,Closed Lost,2026-05-18,2026-05-22,4.0,2026-05-24,2026-05-28,,0.0,False
+L-5780,2026-06-30,Organic Search,Startup (1-10),EdTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5781,2026-04-07,Paid Ads,SMB (11-50),Retail,Priya Patel,MQL,2026-04-08,,,,,,0.0,False
+L-5782,2026-04-20,Referral,Startup (1-10),EdTech,James Chen,Demo Booked,2026-04-23,2026-04-25,2.0,,,,0.0,False
+L-5783,2026-05-18,Referral,Mid-Market (51-200),Retail,James Chen,Demo Completed,2026-05-20,2026-05-27,7.0,2026-05-29,,,0.0,False
+L-5784,2026-06-26,Paid Ads,Mid-Market (51-200),FinTech,James Chen,Lead,,,,,,,0.0,False
+L-5785,2026-05-01,Webinar,SMB (11-50),Retail,Alex Thompson,Lead,,,,,,,0.0,False
+L-5786,2026-05-05,Organic Search,Startup (1-10),HealthTech,James Chen,MQL,2026-05-07,,,,,,0.0,False
+L-5787,2026-05-17,Paid Ads,Mid-Market (51-200),Logistics,Tom Wilson,Closed Lost,2026-05-20,2026-05-28,8.0,2026-05-30,2026-05-31,,0.0,False
+L-5788,2026-04-22,Paid Ads,Mid-Market (51-200),Marketing,Tom Wilson,Lead,,,,,,,0.0,False
+L-5789,2026-06-27,Paid Ads,Mid-Market (51-200),FinTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5790,2026-06-05,Paid Ads,SMB (11-50),Retail,Alex Thompson,Lead,,,,,,,0.0,False
+L-5791,2026-05-13,LinkedIn,Mid-Market (51-200),Marketing,Alex Thompson,MQL,2026-05-16,,,,,,0.0,False
+L-5792,2026-06-21,Organic Search,Mid-Market (51-200),HealthTech,Tom Wilson,Demo Completed,2026-06-22,2026-06-25,3.0,2026-06-29,,,0.0,False
+L-5793,2026-05-31,Organic Search,Mid-Market (51-200),Retail,Priya Patel,Demo Completed,2026-06-01,2026-06-15,14.0,2026-06-19,,,0.0,False
+L-5794,2026-05-25,Webinar,SMB (11-50),EdTech,Priya Patel,Demo Completed,2026-05-26,2026-06-03,8.0,2026-06-10,,,0.0,False
+L-5795,2026-04-04,Paid Ads,SMB (11-50),Retail,Priya Patel,Lead,,,,,,,0.0,False
+L-5796,2026-05-30,Organic Search,Mid-Market (51-200),HealthTech,Maria Santos,MQL,2026-05-31,,,,,,0.0,False
+L-5797,2026-06-04,Cold Outreach,Mid-Market (51-200),EdTech,Tom Wilson,MQL,2026-06-06,,,,,,0.0,False
+L-5798,2026-06-05,Referral,Startup (1-10),Logistics,James Chen,Demo Completed,2026-06-08,2026-06-18,10.0,2026-06-21,,,0.0,False
+L-5799,2026-05-01,Paid Ads,Startup (1-10),HealthTech,James Chen,Demo Completed,2026-05-04,2026-05-07,3.0,2026-05-09,,,0.0,False
+L-5800,2026-05-26,Paid Ads,Startup (1-10),EdTech,James Chen,Lead,,,,,,,0.0,False
+L-5801,2026-06-26,LinkedIn,SMB (11-50),Logistics,Alex Thompson,MQL,2026-06-27,,,,,,0.0,False
+L-5802,2026-05-17,LinkedIn,Startup (1-10),EdTech,Alex Thompson,MQL,2026-05-18,,,,,,0.0,False
+L-5803,2026-06-28,Paid Ads,Startup (1-10),HealthTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5804,2026-04-15,Referral,SMB (11-50),EdTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5805,2026-04-29,LinkedIn,Startup (1-10),Retail,Alex Thompson,Closed Lost,2026-05-02,2026-05-07,5.0,2026-05-13,2026-05-17,,0.0,False
+L-5806,2026-04-30,Paid Ads,Startup (1-10),Logistics,Maria Santos,Demo Completed,2026-05-03,2026-05-05,2.0,2026-05-10,,,0.0,False
+L-5807,2026-05-04,Referral,Startup (1-10),FinTech,Priya Patel,MQL,2026-05-05,,,,,,0.0,False
+L-5808,2026-05-12,Paid Ads,SMB (11-50),FinTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5809,2026-06-09,Paid Ads,Mid-Market (51-200),Logistics,Maria Santos,Demo Completed,2026-06-12,2026-06-21,9.0,2026-06-23,,,0.0,False
+L-5810,2026-04-09,Paid Ads,Startup (1-10),Retail,James Chen,Demo Completed,2026-04-11,2026-04-14,3.0,2026-04-19,,,0.0,False
+L-5811,2026-05-06,Organic Search,SMB (11-50),EdTech,Priya Patel,MQL,2026-05-08,,,,,,0.0,False
+L-5812,2026-06-07,Paid Ads,Startup (1-10),Retail,Maria Santos,Lead,,,,,,,0.0,False
+L-5813,2026-04-29,Organic Search,SMB (11-50),Retail,Maria Santos,Closed Lost,2026-04-30,2026-05-08,8.0,2026-05-09,2026-05-15,,0.0,False
+L-5814,2026-06-17,Organic Search,Enterprise (200+),Marketing,Priya Patel,Demo Booked,2026-06-20,2026-06-27,7.0,,,,0.0,False
+L-5815,2026-04-27,Webinar,Startup (1-10),Retail,Tom Wilson,Demo Completed,2026-04-28,2026-04-29,1.0,2026-05-03,,,0.0,False
+L-5816,2026-05-10,Organic Search,Startup (1-10),EdTech,James Chen,Demo Booked,2026-05-12,2026-05-23,11.0,,,,0.0,False
+L-5817,2026-04-18,Organic Search,Startup (1-10),Retail,Alex Thompson,MQL,2026-04-20,,,,,,0.0,False
+L-5818,2026-04-28,LinkedIn,SMB (11-50),Logistics,Maria Santos,MQL,2026-04-30,,,,,,0.0,False
+L-5819,2026-06-17,LinkedIn,SMB (11-50),Logistics,Maria Santos,MQL,2026-06-19,,,,,,0.0,False
+L-5820,2026-06-10,Organic Search,Mid-Market (51-200),Retail,James Chen,Lead,,,,,,,0.0,False
+L-5821,2026-05-17,Organic Search,Mid-Market (51-200),FinTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5822,2026-04-07,Paid Ads,Enterprise (200+),Logistics,Alex Thompson,Demo Completed,2026-04-10,2026-04-15,5.0,2026-04-19,,,0.0,False
+L-5823,2026-04-22,Cold Outreach,SMB (11-50),Logistics,Alex Thompson,Lead,,,,,,,0.0,False
+L-5824,2026-06-12,Webinar,Mid-Market (51-200),Logistics,Priya Patel,Demo Completed,2026-06-15,2026-06-16,1.0,2026-06-20,,,0.0,False
+L-5825,2026-05-22,LinkedIn,Startup (1-10),Retail,Priya Patel,Lead,,,,,,,0.0,False
+L-5826,2026-04-09,Paid Ads,Mid-Market (51-200),FinTech,James Chen,MQL,2026-04-12,,,,,,0.0,False
+L-5827,2026-04-26,Referral,Enterprise (200+),Marketing,Maria Santos,Lead,,,,,,,0.0,False
+L-5828,2026-06-01,LinkedIn,Startup (1-10),Logistics,James Chen,Demo Completed,2026-06-02,2026-06-03,1.0,2026-06-09,,,0.0,False
+L-5829,2026-06-18,Paid Ads,Enterprise (200+),EdTech,Tom Wilson,MQL,2026-06-20,,,,,,0.0,False
+L-5830,2026-06-16,LinkedIn,SMB (11-50),EdTech,Maria Santos,Demo Booked,2026-06-19,2026-06-21,2.0,,,,0.0,False
+L-5831,2026-06-10,Paid Ads,Mid-Market (51-200),EdTech,Priya Patel,MQL,2026-06-12,,,,,,0.0,False
+L-5832,2026-04-12,Organic Search,Mid-Market (51-200),FinTech,Tom Wilson,Demo Booked,2026-04-15,2026-04-19,4.0,,,,0.0,False
+L-5833,2026-04-22,Paid Ads,Mid-Market (51-200),FinTech,James Chen,MQL,2026-04-24,,,,,,0.0,False
+L-5834,2026-05-18,LinkedIn,Mid-Market (51-200),Marketing,Priya Patel,Lead,,,,,,,0.0,False
+L-5835,2026-05-03,LinkedIn,Mid-Market (51-200),HealthTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5836,2026-04-02,Paid Ads,Startup (1-10),HealthTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5837,2026-06-05,LinkedIn,SMB (11-50),HealthTech,Maria Santos,Closed Lost,2026-06-07,2026-06-13,6.0,2026-06-14,2026-06-18,,0.0,False
+L-5838,2026-05-24,Organic Search,Startup (1-10),Retail,Maria Santos,Lead,,,,,,,0.0,False
+L-5839,2026-05-01,LinkedIn,Startup (1-10),Logistics,Tom Wilson,MQL,2026-05-03,,,,,,0.0,False
+L-5840,2026-06-02,LinkedIn,SMB (11-50),FinTech,Alex Thompson,Demo Booked,2026-06-05,2026-06-16,11.0,,,,0.0,False
+L-5841,2026-04-22,Organic Search,Mid-Market (51-200),Retail,James Chen,MQL,2026-04-24,,,,,,0.0,False
+L-5842,2026-05-26,Webinar,SMB (11-50),EdTech,Maria Santos,MQL,2026-05-27,,,,,,0.0,False
+L-5843,2026-05-11,Organic Search,Mid-Market (51-200),FinTech,Alex Thompson,Demo Completed,2026-05-12,2026-05-13,1.0,2026-05-19,,,0.0,False
+L-5844,2026-06-08,Paid Ads,Startup (1-10),Logistics,Tom Wilson,MQL,2026-06-10,,,,,,0.0,False
+L-5845,2026-05-20,LinkedIn,Enterprise (200+),Marketing,Alex Thompson,Closed Lost,2026-05-23,2026-06-01,9.0,2026-06-03,2026-06-10,,0.0,False
+L-5846,2026-06-07,LinkedIn,Startup (1-10),EdTech,Alex Thompson,MQL,2026-06-10,,,,,,0.0,False
+L-5847,2026-05-02,Organic Search,SMB (11-50),Retail,Alex Thompson,MQL,2026-05-03,,,,,,0.0,False
+L-5848,2026-06-10,LinkedIn,Enterprise (200+),EdTech,Maria Santos,Demo Completed,2026-06-12,2026-06-21,9.0,2026-06-23,,,0.0,False
+L-5849,2026-05-14,Organic Search,Mid-Market (51-200),Retail,Tom Wilson,Lead,,,,,,,0.0,False
+L-5850,2026-06-19,Organic Search,SMB (11-50),HealthTech,James Chen,Lead,,,,,,,0.0,False
+L-5851,2026-05-22,Referral,Startup (1-10),HealthTech,Alex Thompson,Closed Lost,2026-05-23,2026-05-30,7.0,2026-06-05,2026-06-10,,0.0,False
+L-5852,2026-05-05,LinkedIn,Mid-Market (51-200),FinTech,Priya Patel,MQL,2026-05-07,,,,,,0.0,False
+L-5853,2026-06-24,Paid Ads,SMB (11-50),Logistics,Alex Thompson,Demo Booked,2026-06-25,2026-06-29,4.0,,,,0.0,False
+L-5854,2026-06-04,Organic Search,Mid-Market (51-200),Retail,James Chen,Demo Completed,2026-06-06,2026-06-16,10.0,2026-06-23,,,0.0,False
+L-5855,2026-06-18,Organic Search,Startup (1-10),Marketing,Maria Santos,Lead,,,,,,,0.0,False
+L-5856,2026-06-30,Paid Ads,SMB (11-50),Logistics,Maria Santos,Lead,,,,,,,0.0,False
+L-5857,2026-05-07,Paid Ads,SMB (11-50),EdTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5858,2026-06-05,LinkedIn,Startup (1-10),FinTech,Priya Patel,Demo Completed,2026-06-06,2026-06-11,5.0,2026-06-13,,,0.0,False
+L-5859,2026-04-01,Webinar,SMB (11-50),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-5860,2026-05-11,LinkedIn,Mid-Market (51-200),Retail,Alex Thompson,Lead,,,,,,,0.0,False
+L-5861,2026-06-29,Paid Ads,SMB (11-50),Retail,Tom Wilson,Lead,,,,,,,0.0,False
+L-5862,2026-04-12,Paid Ads,Startup (1-10),Marketing,James Chen,Lead,,,,,,,0.0,False
+L-5863,2026-06-10,Referral,SMB (11-50),HealthTech,Priya Patel,Demo Completed,2026-06-12,2026-06-24,12.0,2026-06-30,,,0.0,False
+L-5864,2026-06-09,LinkedIn,Startup (1-10),HealthTech,Maria Santos,MQL,2026-06-12,,,,,,0.0,False
+L-5865,2026-06-24,Organic Search,SMB (11-50),HealthTech,Priya Patel,Demo Completed,2026-06-25,2026-06-26,1.0,2026-06-28,,,0.0,False
+L-5866,2026-04-01,Organic Search,Startup (1-10),HealthTech,James Chen,MQL,2026-04-03,,,,,,0.0,False
+L-5867,2026-04-21,Organic Search,Enterprise (200+),EdTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5868,2026-04-20,Cold Outreach,Startup (1-10),Marketing,Tom Wilson,Lead,,,,,,,0.0,False
+L-5869,2026-05-24,Webinar,SMB (11-50),EdTech,Tom Wilson,Closed Lost,2026-05-26,2026-05-29,3.0,2026-05-30,2026-06-01,,0.0,False
+L-5870,2026-06-08,Organic Search,Startup (1-10),HealthTech,Alex Thompson,Demo Booked,2026-06-09,2026-06-13,4.0,,,,0.0,False
+L-5871,2026-06-08,Webinar,SMB (11-50),HealthTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5872,2026-04-23,Referral,Mid-Market (51-200),HealthTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5873,2026-05-22,LinkedIn,Mid-Market (51-200),HealthTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5874,2026-05-30,Webinar,SMB (11-50),HealthTech,Alex Thompson,MQL,2026-05-31,,,,,,0.0,False
+L-5875,2026-05-28,Webinar,Enterprise (200+),Retail,Maria Santos,Lead,,,,,,,0.0,False
+L-5876,2026-05-02,LinkedIn,Startup (1-10),Marketing,Tom Wilson,Lead,,,,,,,0.0,False
+L-5877,2026-04-01,Referral,SMB (11-50),HealthTech,James Chen,Demo Completed,2026-04-04,2026-04-08,4.0,2026-04-13,,,0.0,False
+L-5878,2026-06-15,Paid Ads,Startup (1-10),HealthTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5879,2026-06-22,Paid Ads,Mid-Market (51-200),FinTech,Priya Patel,MQL,2026-06-25,,,,,,0.0,False
+L-5880,2026-04-15,Referral,SMB (11-50),EdTech,Maria Santos,Demo Completed,2026-04-18,2026-04-28,10.0,2026-04-30,,,0.0,False
+L-5881,2026-04-14,Paid Ads,Enterprise (200+),Retail,Tom Wilson,Lead,,,,,,,0.0,False
+L-5882,2026-05-11,Paid Ads,SMB (11-50),Marketing,Priya Patel,Lead,,,,,,,0.0,False
+L-5883,2026-04-28,Paid Ads,Mid-Market (51-200),EdTech,James Chen,MQL,2026-04-30,,,,,,0.0,False
+L-5884,2026-04-23,Webinar,Mid-Market (51-200),Marketing,Tom Wilson,Demo Booked,2026-04-24,2026-05-03,9.0,,,,0.0,False
+L-5885,2026-04-24,Cold Outreach,Enterprise (200+),EdTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5886,2026-04-26,Organic Search,Startup (1-10),Marketing,Maria Santos,Lead,,,,,,,0.0,False
+L-5887,2026-05-25,Referral,SMB (11-50),Logistics,James Chen,Demo Completed,2026-05-27,2026-06-01,5.0,2026-06-04,,,0.0,False
+L-5888,2026-06-20,Paid Ads,SMB (11-50),Logistics,Alex Thompson,MQL,2026-06-22,,,,,,0.0,False
+L-5889,2026-05-09,Paid Ads,Enterprise (200+),Logistics,Tom Wilson,Lead,,,,,,,0.0,False
+L-5890,2026-04-10,Organic Search,Startup (1-10),HealthTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5891,2026-04-05,Organic Search,Mid-Market (51-200),EdTech,Tom Wilson,Closed Won,2026-04-08,2026-04-17,9.0,2026-04-18,2026-04-23,2026-05-20,33139.36,False
+L-5892,2026-06-11,Paid Ads,Mid-Market (51-200),Logistics,James Chen,Lead,,,,,,,0.0,False
+L-5893,2026-05-28,LinkedIn,Startup (1-10),Marketing,Tom Wilson,Lead,,,,,,,0.0,False
+L-5894,2026-06-25,Referral,SMB (11-50),FinTech,Tom Wilson,MQL,2026-06-28,,,,,,0.0,False
+L-5895,2026-04-19,Paid Ads,Mid-Market (51-200),HealthTech,Maria Santos,Demo Booked,2026-04-20,2026-05-02,12.0,,,,0.0,False
+L-5896,2026-05-09,Organic Search,SMB (11-50),Retail,James Chen,Demo Completed,2026-05-10,2026-05-11,1.0,2026-05-17,,,0.0,False
+L-5897,2026-05-10,Paid Ads,Startup (1-10),HealthTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5898,2026-06-14,LinkedIn,SMB (11-50),EdTech,Priya Patel,MQL,2026-06-16,,,,,,0.0,False
+L-5899,2026-05-08,Paid Ads,Mid-Market (51-200),Marketing,Alex Thompson,Lead,,,,,,,0.0,False
+L-5900,2026-04-15,Paid Ads,Enterprise (200+),FinTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5901,2026-05-26,Referral,SMB (11-50),HealthTech,James Chen,Demo Booked,2026-05-28,2026-06-06,9.0,,,,0.0,False
+L-5902,2026-05-05,Organic Search,Startup (1-10),Retail,Alex Thompson,Lead,,,,,,,0.0,False
+L-5903,2026-05-12,Organic Search,Startup (1-10),HealthTech,James Chen,Lead,,,,,,,0.0,False
+L-5904,2026-04-16,Organic Search,SMB (11-50),HealthTech,Tom Wilson,MQL,2026-04-17,,,,,,0.0,False
+L-5905,2026-05-10,Cold Outreach,Startup (1-10),FinTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5906,2026-05-07,Paid Ads,Startup (1-10),EdTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5907,2026-04-08,Paid Ads,SMB (11-50),EdTech,Priya Patel,MQL,2026-04-10,,,,,,0.0,False
+L-5908,2026-05-03,Paid Ads,Mid-Market (51-200),HealthTech,Priya Patel,MQL,2026-05-04,,,,,,0.0,False
+L-5909,2026-04-17,Paid Ads,Startup (1-10),Logistics,James Chen,MQL,2026-04-18,,,,,,0.0,False
+L-5910,2026-04-25,Paid Ads,Enterprise (200+),Retail,James Chen,Lead,,,,,,,0.0,False
+L-5911,2026-05-22,LinkedIn,SMB (11-50),Logistics,Maria Santos,Lead,,,,,,,0.0,False
+L-5912,2026-04-23,Organic Search,Mid-Market (51-200),Retail,Maria Santos,Demo Completed,2026-04-24,2026-05-08,14.0,2026-05-12,,,0.0,False
+L-5913,2026-05-29,Referral,Mid-Market (51-200),Marketing,Alex Thompson,Lead,,,,,,,0.0,False
+L-5914,2026-04-01,Paid Ads,Mid-Market (51-200),Logistics,James Chen,Lead,,,,,,,0.0,False
+L-5915,2026-06-10,Paid Ads,Mid-Market (51-200),Retail,Maria Santos,Lead,,,,,,,0.0,False
+L-5916,2026-04-12,LinkedIn,SMB (11-50),FinTech,Tom Wilson,MQL,2026-04-15,,,,,,0.0,False
+L-5917,2026-06-14,Paid Ads,Mid-Market (51-200),EdTech,James Chen,MQL,2026-06-17,,,,,,0.0,False
+L-5918,2026-05-27,Organic Search,SMB (11-50),Marketing,Alex Thompson,Lead,,,,,,,0.0,False
+L-5919,2026-04-13,Referral,Startup (1-10),HealthTech,Priya Patel,Demo Completed,2026-04-15,2026-04-21,6.0,2026-04-23,,,0.0,False
+L-5920,2026-04-18,Referral,Startup (1-10),HealthTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5921,2026-05-25,Paid Ads,SMB (11-50),FinTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5922,2026-04-12,Organic Search,SMB (11-50),Marketing,Tom Wilson,Demo Completed,2026-04-13,2026-04-19,6.0,2026-04-26,,,0.0,False
+L-5923,2026-04-22,Paid Ads,Mid-Market (51-200),Retail,Priya Patel,Lead,,,,,,,0.0,False
+L-5924,2026-05-27,Paid Ads,Enterprise (200+),Retail,Maria Santos,MQL,2026-05-30,,,,,,0.0,False
+L-5925,2026-04-03,Referral,SMB (11-50),Logistics,Alex Thompson,Closed Won,2026-04-05,2026-04-17,12.0,2026-04-24,2026-05-01,2026-05-22,19522.63,False
+L-5926,2026-05-05,Cold Outreach,Mid-Market (51-200),Retail,Alex Thompson,Closed Lost,2026-05-06,2026-05-20,14.0,2026-05-23,2026-05-25,,0.0,False
+L-5927,2026-06-20,LinkedIn,Mid-Market (51-200),Logistics,Tom Wilson,Lead,,,,,,,0.0,False
+L-5928,2026-06-27,Referral,SMB (11-50),Logistics,Alex Thompson,MQL,2026-06-29,,,,,,0.0,False
+L-5929,2026-04-12,LinkedIn,SMB (11-50),Retail,Alex Thompson,MQL,2026-04-13,,,,,,0.0,False
+L-5930,2026-05-13,LinkedIn,SMB (11-50),EdTech,James Chen,Lead,,,,,,,0.0,False
+L-5931,2026-06-28,LinkedIn,Startup (1-10),Logistics,Tom Wilson,MQL,2026-06-29,,,,,,0.0,False
+L-5932,2026-05-10,LinkedIn,Mid-Market (51-200),FinTech,Tom Wilson,Demo Completed,2026-05-12,2026-05-18,6.0,2026-05-19,,,0.0,False
+L-5933,2026-04-04,Webinar,Enterprise (200+),Retail,Priya Patel,Lead,,,,,,,0.0,False
+L-5934,2026-05-12,Webinar,SMB (11-50),Logistics,Tom Wilson,Demo Completed,2026-05-13,2026-05-23,10.0,2026-05-27,,,0.0,False
+L-5935,2026-05-18,Organic Search,Mid-Market (51-200),EdTech,Alex Thompson,Closed Lost,2026-05-20,2026-05-28,8.0,2026-06-02,2026-06-07,,0.0,False
+L-5936,2026-06-22,Referral,Startup (1-10),FinTech,Alex Thompson,Demo Booked,2026-06-23,2026-06-29,6.0,,,,0.0,False
+L-5937,2026-06-06,LinkedIn,Startup (1-10),HealthTech,James Chen,Lead,,,,,,,0.0,False
+L-5938,2026-05-31,Paid Ads,Enterprise (200+),Marketing,Priya Patel,MQL,2026-06-02,,,,,,0.0,False
+L-5939,2026-04-01,Organic Search,Mid-Market (51-200),EdTech,Priya Patel,MQL,2026-04-02,,,,,,0.0,False
+L-5940,2026-04-10,LinkedIn,Enterprise (200+),FinTech,James Chen,Demo Completed,2026-04-12,2026-04-22,10.0,2026-04-26,,,0.0,False
+L-5941,2026-05-21,Paid Ads,Mid-Market (51-200),HealthTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5942,2026-04-27,LinkedIn,Mid-Market (51-200),FinTech,Tom Wilson,MQL,2026-04-29,,,,,,0.0,False
+L-5943,2026-06-29,Organic Search,SMB (11-50),EdTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5944,2026-05-07,Paid Ads,Mid-Market (51-200),FinTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5945,2026-05-11,LinkedIn,Startup (1-10),HealthTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5946,2026-06-29,LinkedIn,SMB (11-50),Retail,Priya Patel,Lead,,,,,,,0.0,False
+L-5947,2026-04-19,Webinar,Enterprise (200+),Retail,Priya Patel,Lead,,,,,,,0.0,False
+L-5948,2026-05-11,LinkedIn,Startup (1-10),HealthTech,James Chen,Lead,,,,,,,0.0,False
+L-5949,2026-05-21,Referral,Startup (1-10),Logistics,Tom Wilson,Demo Completed,2026-05-24,2026-05-30,6.0,2026-06-06,,,0.0,False
+L-5950,2026-04-10,Cold Outreach,Enterprise (200+),Marketing,Maria Santos,Lead,,,,,,,0.0,False
+L-5951,2026-06-06,Paid Ads,Enterprise (200+),HealthTech,James Chen,MQL,2026-06-07,,,,,,0.0,False
+L-5952,2026-06-02,Paid Ads,SMB (11-50),Retail,James Chen,MQL,2026-06-04,,,,,,0.0,False
+L-5953,2026-05-09,LinkedIn,Mid-Market (51-200),Retail,Maria Santos,Demo Completed,2026-05-11,2026-05-12,1.0,2026-05-14,,,0.0,False
+L-5954,2026-05-31,LinkedIn,SMB (11-50),HealthTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5955,2026-06-29,Paid Ads,SMB (11-50),Logistics,Maria Santos,Lead,,,,,,,0.0,False
+L-5956,2026-04-28,LinkedIn,Mid-Market (51-200),HealthTech,Tom Wilson,MQL,2026-05-01,,,,,,0.0,False
+L-5957,2026-06-25,Organic Search,Mid-Market (51-200),Retail,Alex Thompson,MQL,2026-06-26,,,,,,0.0,False
+L-5958,2026-05-30,Organic Search,SMB (11-50),EdTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5959,2026-06-04,LinkedIn,Startup (1-10),Marketing,Priya Patel,MQL,2026-06-07,,,,,,0.0,False
+L-5960,2026-06-02,Webinar,SMB (11-50),FinTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5961,2026-05-07,LinkedIn,Startup (1-10),Logistics,Tom Wilson,Lead,,,,,,,0.0,False
+L-5962,2026-04-15,Paid Ads,Mid-Market (51-200),Logistics,James Chen,MQL,2026-04-16,,,,,,0.0,False
+L-5963,2026-05-08,Paid Ads,Mid-Market (51-200),Logistics,Tom Wilson,Lead,,,,,,,0.0,False
+L-5964,2026-06-28,Paid Ads,Mid-Market (51-200),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-5965,2026-06-05,Organic Search,Startup (1-10),Logistics,Alex Thompson,MQL,2026-06-07,,,,,,0.0,False
+L-5966,2026-05-01,Webinar,SMB (11-50),FinTech,Maria Santos,Lead,,,,,,,0.0,False
+L-5967,2026-05-25,Paid Ads,Mid-Market (51-200),Retail,Tom Wilson,MQL,2026-05-27,,,,,,0.0,False
+L-5968,2026-06-20,Organic Search,SMB (11-50),Logistics,James Chen,MQL,2026-06-22,,,,,,0.0,False
+L-5969,2026-04-27,Organic Search,Mid-Market (51-200),EdTech,Maria Santos,MQL,2026-04-30,,,,,,0.0,False
+L-5970,2026-04-14,Organic Search,Mid-Market (51-200),EdTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5971,2026-04-29,Paid Ads,SMB (11-50),Logistics,Priya Patel,Demo Completed,2026-04-30,2026-05-04,4.0,2026-05-10,,,0.0,False
+L-5972,2026-06-30,Webinar,Mid-Market (51-200),Retail,Priya Patel,Lead,,,,,,,0.0,False
+L-5973,2026-04-29,Referral,Startup (1-10),HealthTech,Priya Patel,Closed Lost,2026-05-02,2026-05-06,4.0,2026-05-13,2026-05-17,,0.0,False
+L-5974,2026-04-20,Organic Search,Mid-Market (51-200),Retail,Tom Wilson,MQL,2026-04-23,,,,,,0.0,False
+L-5975,2026-04-06,LinkedIn,Startup (1-10),Retail,James Chen,MQL,2026-04-09,,,,,,0.0,False
+L-5976,2026-04-06,Paid Ads,Enterprise (200+),Retail,Maria Santos,Lead,,,,,,,0.0,False
+L-5977,2026-05-23,LinkedIn,Startup (1-10),FinTech,Maria Santos,MQL,2026-05-24,,,,,,0.0,False
+L-5978,2026-06-25,Referral,Startup (1-10),HealthTech,Alex Thompson,MQL,2026-06-26,,,,,,0.0,False
+L-5979,2026-05-31,Referral,Startup (1-10),FinTech,Alex Thompson,Demo Booked,2026-06-01,2026-06-08,7.0,,,,0.0,False
+L-5980,2026-04-09,Cold Outreach,Mid-Market (51-200),Retail,Tom Wilson,Closed Lost,2026-04-11,2026-04-14,3.0,2026-04-20,2026-04-26,,0.0,False
+L-5981,2026-06-22,LinkedIn,Mid-Market (51-200),FinTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-5982,2026-04-04,LinkedIn,SMB (11-50),HealthTech,James Chen,Lead,,,,,,,0.0,False
+L-5983,2026-05-10,LinkedIn,Mid-Market (51-200),EdTech,James Chen,Lead,,,,,,,0.0,False
+L-5984,2026-06-09,Paid Ads,SMB (11-50),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-5985,2026-06-20,Paid Ads,Mid-Market (51-200),Retail,Priya Patel,Lead,,,,,,,0.0,False
+L-5986,2026-06-21,Organic Search,SMB (11-50),EdTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5987,2026-04-27,Paid Ads,Enterprise (200+),EdTech,Tom Wilson,MQL,2026-04-30,,,,,,0.0,False
+L-5988,2026-05-26,Paid Ads,Mid-Market (51-200),Retail,Alex Thompson,Lead,,,,,,,0.0,False
+L-5989,2026-05-23,Organic Search,Enterprise (200+),EdTech,Priya Patel,MQL,2026-05-25,,,,,,0.0,False
+L-5990,2026-04-09,Webinar,SMB (11-50),FinTech,Priya Patel,MQL,2026-04-12,,,,,,0.0,False
+L-5991,2026-06-14,LinkedIn,Enterprise (200+),Logistics,Alex Thompson,Lead,,,,,,,0.0,False
+L-5992,2026-06-28,Paid Ads,Mid-Market (51-200),FinTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5993,2026-05-09,Organic Search,Mid-Market (51-200),FinTech,Priya Patel,Lead,,,,,,,0.0,False
+L-5994,2026-04-02,Webinar,Mid-Market (51-200),FinTech,Tom Wilson,MQL,2026-04-04,,,,,,0.0,False
+L-5995,2026-06-28,Referral,SMB (11-50),EdTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-5996,2026-04-22,Webinar,SMB (11-50),FinTech,Tom Wilson,Demo Booked,2026-04-23,2026-04-28,5.0,,,,0.0,False
+L-5997,2026-04-08,Paid Ads,Startup (1-10),Retail,Alex Thompson,Demo Completed,2026-04-09,2026-04-14,5.0,2026-04-21,,,0.0,False
+L-5998,2026-06-28,Webinar,SMB (11-50),Marketing,James Chen,MQL,2026-06-29,,,,,,0.0,False
+L-5999,2026-05-19,Paid Ads,SMB (11-50),Logistics,Priya Patel,MQL,2026-05-21,,,,,,0.0,False
+L-6000,2026-05-10,Organic Search,Mid-Market (51-200),HealthTech,Maria Santos,Lead,,,,,,,0.0,False
+L-6001,2026-05-04,LinkedIn,Mid-Market (51-200),EdTech,James Chen,Lead,,,,,,,0.0,False
+L-6002,2026-06-21,Organic Search,Startup (1-10),Marketing,Maria Santos,MQL,2026-06-22,,,,,,0.0,False
+L-6003,2026-04-29,Organic Search,Startup (1-10),FinTech,James Chen,Demo Completed,2026-04-30,2026-05-01,1.0,2026-05-04,,,0.0,False
+L-6004,2026-06-20,LinkedIn,Startup (1-10),Marketing,James Chen,Lead,,,,,,,0.0,False
+L-6005,2026-05-17,Webinar,Mid-Market (51-200),Marketing,Tom Wilson,Demo Completed,2026-05-18,2026-05-20,2.0,2026-05-24,,,0.0,False
+L-6006,2026-05-22,Paid Ads,Startup (1-10),HealthTech,James Chen,Closed Lost,2026-05-24,2026-05-28,4.0,2026-05-31,2026-06-07,,0.0,False
+L-6007,2026-05-15,Paid Ads,SMB (11-50),FinTech,Priya Patel,Demo Completed,2026-05-16,2026-05-20,4.0,2026-05-23,,,0.0,False
+L-6008,2026-05-08,Paid Ads,Startup (1-10),HealthTech,Maria Santos,Demo Completed,2026-05-09,2026-05-18,9.0,2026-05-19,,,0.0,False
+L-6009,2026-05-02,Cold Outreach,SMB (11-50),Marketing,Priya Patel,Lead,,,,,,,0.0,False
+L-6010,2026-05-27,Paid Ads,Enterprise (200+),Logistics,James Chen,MQL,2026-05-28,,,,,,0.0,False
+L-6011,2026-05-28,Organic Search,Mid-Market (51-200),FinTech,James Chen,Lead,,,,,,,0.0,False
+L-6012,2026-05-04,Referral,SMB (11-50),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-6013,2026-05-12,Paid Ads,Enterprise (200+),Retail,James Chen,MQL,2026-05-15,,,,,,0.0,False
+L-6014,2026-05-21,LinkedIn,Startup (1-10),Retail,Priya Patel,Lead,,,,,,,0.0,False
+L-6015,2026-06-26,Paid Ads,Startup (1-10),FinTech,Maria Santos,MQL,2026-06-28,,,,,,0.0,False
+L-6016,2026-06-02,Paid Ads,Startup (1-10),Logistics,James Chen,MQL,2026-06-03,,,,,,0.0,False
+L-6017,2026-06-14,Organic Search,Mid-Market (51-200),FinTech,Priya Patel,Lead,,,,,,,0.0,False
+L-6018,2026-04-01,LinkedIn,SMB (11-50),Retail,Maria Santos,MQL,2026-04-02,,,,,,0.0,False
+L-6019,2026-04-19,Cold Outreach,SMB (11-50),Marketing,Priya Patel,MQL,2026-04-20,,,,,,0.0,False
+L-6020,2026-05-27,LinkedIn,Mid-Market (51-200),Retail,Alex Thompson,MQL,2026-05-30,,,,,,0.0,False
+L-6021,2026-06-29,Referral,Enterprise (200+),EdTech,James Chen,Lead,,,,,,,0.0,False
+L-6022,2026-06-17,Paid Ads,Enterprise (200+),FinTech,Alex Thompson,Demo Booked,2026-06-19,2026-06-27,8.0,,,,0.0,False
+L-6023,2026-05-03,Webinar,Mid-Market (51-200),HealthTech,Alex Thompson,Demo Completed,2026-05-05,2026-05-15,10.0,2026-05-21,,,0.0,False
+L-6024,2026-04-21,Referral,Mid-Market (51-200),Marketing,Tom Wilson,Closed Won,2026-04-24,2026-05-03,9.0,2026-05-08,2026-05-09,2026-05-16,53143.08,False
+L-6025,2026-04-22,Paid Ads,Startup (1-10),HealthTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-6026,2026-06-19,Organic Search,Startup (1-10),HealthTech,Priya Patel,MQL,2026-06-22,,,,,,0.0,False
+L-6027,2026-04-21,Referral,Enterprise (200+),HealthTech,James Chen,Churned,2026-04-22,2026-04-23,1.0,2026-04-29,2026-05-05,2026-05-30,44533.33,True
+L-6028,2026-06-08,Paid Ads,Startup (1-10),Retail,Tom Wilson,Lead,,,,,,,0.0,False
+L-6029,2026-05-18,LinkedIn,Mid-Market (51-200),FinTech,Maria Santos,Demo Booked,2026-05-21,2026-05-26,5.0,,,,0.0,False
+L-6030,2026-04-18,Referral,Startup (1-10),Logistics,Maria Santos,MQL,2026-04-19,,,,,,0.0,False
+L-6031,2026-04-04,Paid Ads,SMB (11-50),HealthTech,James Chen,Demo Completed,2026-04-07,2026-04-11,4.0,2026-04-16,,,0.0,False
+L-6032,2026-05-24,Paid Ads,Enterprise (200+),HealthTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-6033,2026-05-07,LinkedIn,Startup (1-10),FinTech,Tom Wilson,Closed Lost,2026-05-10,2026-05-22,12.0,2026-05-24,2026-05-25,,0.0,False
+L-6034,2026-04-08,Organic Search,Startup (1-10),Retail,James Chen,Lead,,,,,,,0.0,False
+L-6035,2026-04-22,Paid Ads,Mid-Market (51-200),EdTech,Alex Thompson,MQL,2026-04-24,,,,,,0.0,False
+L-6036,2026-05-24,Cold Outreach,Mid-Market (51-200),HealthTech,Priya Patel,MQL,2026-05-25,,,,,,0.0,False
+L-6037,2026-06-16,LinkedIn,Startup (1-10),Retail,Alex Thompson,Demo Completed,2026-06-17,2026-06-21,4.0,2026-06-23,,,0.0,False
+L-6038,2026-06-24,Webinar,Enterprise (200+),Retail,Maria Santos,MQL,2026-06-25,,,,,,0.0,False
+L-6039,2026-06-13,Webinar,SMB (11-50),EdTech,Priya Patel,Lead,,,,,,,0.0,False
+L-6040,2026-05-01,Webinar,SMB (11-50),HealthTech,Maria Santos,Closed Won,2026-05-02,2026-05-12,10.0,2026-05-19,2026-05-21,2026-06-07,7026.57,False
+L-6041,2026-05-07,Organic Search,Enterprise (200+),FinTech,James Chen,Lead,,,,,,,0.0,False
+L-6042,2026-05-02,Webinar,Mid-Market (51-200),FinTech,James Chen,Closed Lost,2026-05-03,2026-05-11,8.0,2026-05-18,2026-05-25,,0.0,False
+L-6043,2026-04-09,LinkedIn,Startup (1-10),HealthTech,Maria Santos,Closed Won,2026-04-11,2026-04-25,14.0,2026-04-30,2026-05-05,2026-05-24,3113.76,False
+L-6044,2026-05-21,Organic Search,Startup (1-10),EdTech,Tom Wilson,Demo Completed,2026-05-22,2026-05-26,4.0,2026-06-01,,,0.0,False
+L-6045,2026-06-24,Referral,SMB (11-50),FinTech,James Chen,Demo Booked,2026-06-26,2026-06-29,3.0,,,,0.0,False
+L-6046,2026-04-23,Webinar,Mid-Market (51-200),FinTech,Alex Thompson,Demo Completed,2026-04-25,2026-05-08,13.0,2026-05-13,,,0.0,False
+L-6047,2026-05-11,Webinar,Mid-Market (51-200),Logistics,Alex Thompson,Demo Completed,2026-05-13,2026-05-20,7.0,2026-05-24,,,0.0,False
+L-6048,2026-06-02,Referral,Startup (1-10),Marketing,Alex Thompson,Lead,,,,,,,0.0,False
+L-6049,2026-05-02,Organic Search,Startup (1-10),FinTech,Priya Patel,Demo Completed,2026-05-05,2026-05-07,2.0,2026-05-13,,,0.0,False
+L-6050,2026-06-24,LinkedIn,SMB (11-50),Marketing,James Chen,MQL,2026-06-25,,,,,,0.0,False
+L-6051,2026-05-20,LinkedIn,Startup (1-10),Logistics,Priya Patel,Demo Completed,2026-05-23,2026-06-02,10.0,2026-06-09,,,0.0,False
+L-6052,2026-06-08,Paid Ads,SMB (11-50),Logistics,Alex Thompson,Lead,,,,,,,0.0,False
+L-6053,2026-05-06,LinkedIn,SMB (11-50),HealthTech,Priya Patel,MQL,2026-05-09,,,,,,0.0,False
+L-6054,2026-05-12,Paid Ads,Mid-Market (51-200),Marketing,James Chen,Lead,,,,,,,0.0,False
+L-6055,2026-06-29,Referral,Enterprise (200+),Marketing,Alex Thompson,MQL,2026-06-30,,,,,,0.0,False
+L-6056,2026-05-20,Paid Ads,Mid-Market (51-200),EdTech,Priya Patel,MQL,2026-05-22,,,,,,0.0,False
+L-6057,2026-04-26,Referral,Startup (1-10),EdTech,Alex Thompson,Demo Completed,2026-04-29,2026-05-12,13.0,2026-05-14,,,0.0,False
+L-6058,2026-05-05,LinkedIn,SMB (11-50),FinTech,Tom Wilson,Demo Booked,2026-05-06,2026-05-17,11.0,,,,0.0,False
+L-6059,2026-04-02,Paid Ads,Startup (1-10),EdTech,Alex Thompson,Demo Completed,2026-04-03,2026-04-08,5.0,2026-04-10,,,0.0,False
+L-6060,2026-04-13,Paid Ads,SMB (11-50),FinTech,James Chen,Lead,,,,,,,0.0,False
+L-6061,2026-06-21,Paid Ads,Startup (1-10),HealthTech,James Chen,Lead,,,,,,,0.0,False
+L-6062,2026-06-07,LinkedIn,SMB (11-50),HealthTech,Maria Santos,MQL,2026-06-08,,,,,,0.0,False
+L-6063,2026-04-20,Referral,Mid-Market (51-200),EdTech,Maria Santos,Lead,,,,,,,0.0,False
+L-6064,2026-05-24,Webinar,Mid-Market (51-200),Retail,James Chen,Lead,,,,,,,0.0,False
+L-6065,2026-05-06,LinkedIn,SMB (11-50),Retail,Priya Patel,Demo Completed,2026-05-07,2026-05-10,3.0,2026-05-16,,,0.0,False
+L-6066,2026-05-27,Paid Ads,Mid-Market (51-200),FinTech,Tom Wilson,Demo Completed,2026-05-28,2026-06-10,13.0,2026-06-15,,,0.0,False
+L-6067,2026-06-18,Cold Outreach,Startup (1-10),HealthTech,Alex Thompson,MQL,2026-06-20,,,,,,0.0,False
+L-6068,2026-05-06,Paid Ads,Mid-Market (51-200),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-6069,2026-05-18,Paid Ads,Mid-Market (51-200),Logistics,Priya Patel,MQL,2026-05-19,,,,,,0.0,False
+L-6070,2026-06-17,Webinar,SMB (11-50),EdTech,Tom Wilson,Demo Completed,2026-06-20,2026-06-21,1.0,2026-06-28,,,0.0,False
+L-6071,2026-06-11,Paid Ads,Startup (1-10),Logistics,Priya Patel,Demo Booked,2026-06-14,2026-06-25,11.0,,,,0.0,False
+L-6072,2026-04-26,Organic Search,Startup (1-10),Retail,Tom Wilson,MQL,2026-04-28,,,,,,0.0,False
+L-6073,2026-05-18,Organic Search,Mid-Market (51-200),Logistics,Alex Thompson,Lead,,,,,,,0.0,False
+L-6074,2026-06-08,Paid Ads,Mid-Market (51-200),FinTech,James Chen,Demo Completed,2026-06-10,2026-06-12,2.0,2026-06-16,,,0.0,False
+L-6075,2026-06-28,Organic Search,Startup (1-10),Retail,Maria Santos,MQL,2026-06-30,,,,,,0.0,False
+L-6076,2026-04-02,LinkedIn,SMB (11-50),HealthTech,James Chen,Lead,,,,,,,0.0,False
+L-6077,2026-06-18,Organic Search,Enterprise (200+),EdTech,Priya Patel,MQL,2026-06-20,,,,,,0.0,False
+L-6078,2026-05-04,Webinar,SMB (11-50),Marketing,Priya Patel,Lead,,,,,,,0.0,False
+L-6079,2026-04-30,Organic Search,Startup (1-10),Logistics,Tom Wilson,MQL,2026-05-01,,,,,,0.0,False
+L-6080,2026-06-01,Referral,Startup (1-10),Logistics,Alex Thompson,Demo Completed,2026-06-03,2026-06-13,10.0,2026-06-20,,,0.0,False
+L-6081,2026-06-17,Webinar,SMB (11-50),Marketing,Alex Thompson,MQL,2026-06-19,,,,,,0.0,False
+L-6082,2026-06-29,Organic Search,Mid-Market (51-200),HealthTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-6083,2026-06-03,Paid Ads,Mid-Market (51-200),FinTech,Tom Wilson,Demo Booked,2026-06-04,2026-06-09,5.0,,,,0.0,False
+L-6084,2026-04-26,Organic Search,Mid-Market (51-200),Retail,Alex Thompson,Demo Completed,2026-04-27,2026-04-29,2.0,2026-05-04,,,0.0,False
+L-6085,2026-06-30,Referral,SMB (11-50),Marketing,Priya Patel,Lead,,,,,,,0.0,False
+L-6086,2026-06-03,Referral,Mid-Market (51-200),EdTech,James Chen,Demo Completed,2026-06-04,2026-06-16,12.0,2026-06-21,,,0.0,False
+L-6087,2026-06-17,Paid Ads,Mid-Market (51-200),FinTech,Priya Patel,Demo Completed,2026-06-20,2026-06-21,1.0,2026-06-26,,,0.0,False
+L-6088,2026-06-17,Referral,Startup (1-10),EdTech,Priya Patel,MQL,2026-06-18,,,,,,0.0,False
+L-6089,2026-05-11,Organic Search,Startup (1-10),Logistics,Alex Thompson,Demo Completed,2026-05-14,2026-05-18,4.0,2026-05-21,,,0.0,False
+L-6090,2026-05-23,Referral,Startup (1-10),EdTech,James Chen,MQL,2026-05-24,,,,,,0.0,False
+L-6091,2026-04-13,Paid Ads,SMB (11-50),HealthTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-6092,2026-06-26,Cold Outreach,SMB (11-50),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-6093,2026-05-09,Organic Search,Mid-Market (51-200),HealthTech,Maria Santos,Demo Completed,2026-05-12,2026-05-18,6.0,2026-05-23,,,0.0,False
+L-6094,2026-05-23,Organic Search,Mid-Market (51-200),Marketing,Maria Santos,MQL,2026-05-24,,,,,,0.0,False
+L-6095,2026-05-07,Webinar,Mid-Market (51-200),EdTech,Alex Thompson,Demo Booked,2026-05-10,2026-05-12,2.0,,,,0.0,False
+L-6096,2026-05-29,Organic Search,Mid-Market (51-200),HealthTech,James Chen,Lead,,,,,,,0.0,False
+L-6097,2026-05-12,Organic Search,Startup (1-10),Marketing,James Chen,Demo Completed,2026-05-14,2026-05-18,4.0,2026-05-22,,,0.0,False
+L-6098,2026-05-18,Referral,SMB (11-50),EdTech,Maria Santos,Demo Completed,2026-05-21,2026-05-30,9.0,2026-05-31,,,0.0,False
+L-6099,2026-04-07,Paid Ads,Startup (1-10),HealthTech,James Chen,Demo Completed,2026-04-08,2026-04-17,9.0,2026-04-20,,,0.0,False
+L-6100,2026-05-25,Paid Ads,SMB (11-50),Logistics,Alex Thompson,Lead,,,,,,,0.0,False
+L-6101,2026-04-28,Organic Search,Startup (1-10),FinTech,Maria Santos,Demo Booked,2026-05-01,2026-05-09,8.0,,,,0.0,False
+L-6102,2026-05-21,Organic Search,SMB (11-50),EdTech,Maria Santos,Lead,,,,,,,0.0,False
+L-6103,2026-04-15,Organic Search,Mid-Market (51-200),HealthTech,James Chen,MQL,2026-04-16,,,,,,0.0,False
+L-6104,2026-05-25,Paid Ads,Startup (1-10),Logistics,Priya Patel,Demo Booked,2026-05-28,2026-05-29,1.0,,,,0.0,False
+L-6105,2026-05-17,LinkedIn,SMB (11-50),Logistics,Alex Thompson,MQL,2026-05-18,,,,,,0.0,False
+L-6106,2026-06-29,LinkedIn,Mid-Market (51-200),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-6107,2026-05-02,Paid Ads,Enterprise (200+),HealthTech,Priya Patel,Lead,,,,,,,0.0,False
+L-6108,2026-05-18,Paid Ads,Startup (1-10),Logistics,Tom Wilson,Lead,,,,,,,0.0,False
+L-6109,2026-04-11,Paid Ads,SMB (11-50),HealthTech,Priya Patel,Lead,,,,,,,0.0,False
+L-6110,2026-05-24,Organic Search,SMB (11-50),EdTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-6111,2026-06-05,Cold Outreach,Mid-Market (51-200),Logistics,Maria Santos,Lead,,,,,,,0.0,False
+L-6112,2026-06-16,Paid Ads,SMB (11-50),Marketing,Maria Santos,MQL,2026-06-18,,,,,,0.0,False
+L-6113,2026-05-19,Paid Ads,Mid-Market (51-200),Retail,James Chen,Demo Completed,2026-05-20,2026-05-27,7.0,2026-05-31,,,0.0,False
+L-6114,2026-04-08,Paid Ads,Enterprise (200+),Logistics,Alex Thompson,MQL,2026-04-09,,,,,,0.0,False
+L-6115,2026-06-27,Paid Ads,Mid-Market (51-200),HealthTech,Priya Patel,MQL,2026-06-29,,,,,,0.0,False
+L-6116,2026-05-09,Referral,Mid-Market (51-200),FinTech,James Chen,MQL,2026-05-11,,,,,,0.0,False
+L-6117,2026-06-04,Paid Ads,Startup (1-10),EdTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-6118,2026-05-24,Organic Search,Mid-Market (51-200),FinTech,Maria Santos,Lead,,,,,,,0.0,False
+L-6119,2026-05-08,Paid Ads,Mid-Market (51-200),Logistics,Tom Wilson,Lead,,,,,,,0.0,False
+L-6120,2026-05-30,Referral,Startup (1-10),FinTech,Priya Patel,Demo Completed,2026-05-31,2026-06-13,13.0,2026-06-16,,,0.0,False
+L-6121,2026-04-01,LinkedIn,Mid-Market (51-200),Retail,Maria Santos,Lead,,,,,,,0.0,False
+L-6122,2026-06-26,LinkedIn,SMB (11-50),Marketing,James Chen,MQL,2026-06-29,,,,,,0.0,False
+L-6123,2026-04-15,Webinar,SMB (11-50),Marketing,Priya Patel,Demo Booked,2026-04-17,2026-04-29,12.0,,,,0.0,False
+L-6124,2026-04-08,Paid Ads,Mid-Market (51-200),FinTech,James Chen,Demo Completed,2026-04-10,2026-04-16,6.0,2026-04-20,,,0.0,False
+L-6125,2026-06-09,Paid Ads,Mid-Market (51-200),Retail,Tom Wilson,Demo Completed,2026-06-12,2026-06-19,7.0,2026-06-20,,,0.0,False
+L-6126,2026-04-11,LinkedIn,SMB (11-50),FinTech,Maria Santos,Lead,,,,,,,0.0,False
+L-6127,2026-04-16,Organic Search,Mid-Market (51-200),Retail,James Chen,Lead,,,,,,,0.0,False
+L-6128,2026-05-14,Organic Search,Startup (1-10),HealthTech,Maria Santos,MQL,2026-05-15,,,,,,0.0,False
+L-6129,2026-05-03,LinkedIn,Mid-Market (51-200),Marketing,Alex Thompson,MQL,2026-05-05,,,,,,0.0,False
+L-6130,2026-05-03,Paid Ads,SMB (11-50),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-6131,2026-06-27,Paid Ads,Startup (1-10),HealthTech,James Chen,Lead,,,,,,,0.0,False
+L-6132,2026-04-17,Cold Outreach,Mid-Market (51-200),FinTech,Maria Santos,Lead,,,,,,,0.0,False
+L-6133,2026-05-14,Referral,Startup (1-10),Logistics,James Chen,MQL,2026-05-15,,,,,,0.0,False
+L-6134,2026-04-14,Paid Ads,Enterprise (200+),EdTech,Tom Wilson,MQL,2026-04-15,,,,,,0.0,False
+L-6135,2026-05-29,Organic Search,Enterprise (200+),HealthTech,Tom Wilson,Demo Completed,2026-05-31,2026-06-14,14.0,2026-06-15,,,0.0,False
+L-6136,2026-05-03,Referral,Startup (1-10),Logistics,James Chen,MQL,2026-05-06,,,,,,0.0,False
+L-6137,2026-04-13,Organic Search,SMB (11-50),FinTech,Alex Thompson,MQL,2026-04-16,,,,,,0.0,False
+L-6138,2026-05-14,Webinar,Mid-Market (51-200),EdTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-6139,2026-04-17,Referral,SMB (11-50),Marketing,Tom Wilson,MQL,2026-04-18,,,,,,0.0,False
+L-6140,2026-05-19,Referral,Mid-Market (51-200),Retail,Tom Wilson,Demo Completed,2026-05-20,2026-05-26,6.0,2026-05-27,,,0.0,False
+L-6141,2026-04-19,Webinar,Startup (1-10),Retail,James Chen,Lead,,,,,,,0.0,False
+L-6142,2026-05-28,Paid Ads,Startup (1-10),EdTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-6143,2026-04-23,Paid Ads,Mid-Market (51-200),Logistics,Alex Thompson,Demo Booked,2026-04-25,2026-04-29,4.0,,,,0.0,False
+L-6144,2026-05-03,LinkedIn,Startup (1-10),EdTech,Priya Patel,MQL,2026-05-06,,,,,,0.0,False
+L-6145,2026-06-18,Referral,Mid-Market (51-200),Retail,Maria Santos,MQL,2026-06-19,,,,,,0.0,False
+L-6146,2026-05-21,LinkedIn,SMB (11-50),EdTech,Maria Santos,MQL,2026-05-22,,,,,,0.0,False
+L-6147,2026-05-05,Referral,Mid-Market (51-200),Retail,Tom Wilson,MQL,2026-05-08,,,,,,0.0,False
+L-6148,2026-06-14,Paid Ads,Mid-Market (51-200),HealthTech,James Chen,Lead,,,,,,,0.0,False
+L-6149,2026-06-21,LinkedIn,Startup (1-10),Marketing,James Chen,Lead,,,,,,,0.0,False
+L-6150,2026-05-07,Organic Search,Mid-Market (51-200),Marketing,Maria Santos,Demo Completed,2026-05-09,2026-05-20,11.0,2026-05-25,,,0.0,False
+L-6151,2026-04-12,Paid Ads,Mid-Market (51-200),Retail,Priya Patel,Lead,,,,,,,0.0,False
+L-6152,2026-04-11,Organic Search,SMB (11-50),Marketing,Alex Thompson,Demo Booked,2026-04-13,2026-04-14,1.0,,,,0.0,False
+L-6153,2026-05-27,Organic Search,Startup (1-10),HealthTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-6154,2026-06-29,LinkedIn,Mid-Market (51-200),FinTech,Priya Patel,Lead,,,,,,,0.0,False
+L-6155,2026-04-21,Paid Ads,SMB (11-50),Retail,Alex Thompson,Lead,,,,,,,0.0,False
+L-6156,2026-05-25,Paid Ads,Startup (1-10),Marketing,Tom Wilson,MQL,2026-05-28,,,,,,0.0,False
+L-6157,2026-05-20,Paid Ads,Enterprise (200+),Logistics,Tom Wilson,MQL,2026-05-22,,,,,,0.0,False
+L-6158,2026-04-10,Organic Search,SMB (11-50),HealthTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-6159,2026-05-01,Organic Search,Mid-Market (51-200),FinTech,James Chen,MQL,2026-05-04,,,,,,0.0,False
+L-6160,2026-04-01,Paid Ads,Mid-Market (51-200),FinTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-6161,2026-06-07,Cold Outreach,Mid-Market (51-200),FinTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-6162,2026-04-30,Paid Ads,SMB (11-50),Logistics,Maria Santos,Closed Lost,2026-05-03,2026-05-09,6.0,2026-05-12,2026-05-15,,0.0,False
+L-6163,2026-05-24,Paid Ads,Mid-Market (51-200),HealthTech,Priya Patel,Lead,,,,,,,0.0,False
+L-6164,2026-04-10,Organic Search,Mid-Market (51-200),HealthTech,Priya Patel,Demo Completed,2026-04-12,2026-04-17,5.0,2026-04-18,,,0.0,False
+L-6165,2026-06-23,Referral,Startup (1-10),Logistics,Tom Wilson,MQL,2026-06-24,,,,,,0.0,False
+L-6166,2026-06-05,Paid Ads,Mid-Market (51-200),Logistics,James Chen,Lead,,,,,,,0.0,False
+L-6167,2026-04-07,LinkedIn,SMB (11-50),FinTech,Alex Thompson,Demo Completed,2026-04-09,2026-04-10,1.0,2026-04-16,,,0.0,False
+L-6168,2026-05-12,Paid Ads,Mid-Market (51-200),HealthTech,Priya Patel,Lead,,,,,,,0.0,False
+L-6169,2026-06-14,Paid Ads,Startup (1-10),FinTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-6170,2026-05-15,LinkedIn,Mid-Market (51-200),Marketing,Priya Patel,Closed Lost,2026-05-17,2026-05-29,12.0,2026-06-03,2026-06-08,,0.0,False
+L-6171,2026-04-07,Organic Search,SMB (11-50),HealthTech,Priya Patel,Lead,,,,,,,0.0,False
+L-6172,2026-04-23,Organic Search,SMB (11-50),FinTech,Maria Santos,Demo Booked,2026-04-26,2026-05-09,13.0,,,,0.0,False
+L-6173,2026-04-14,Paid Ads,Enterprise (200+),Marketing,James Chen,Lead,,,,,,,0.0,False
+L-6174,2026-04-06,LinkedIn,SMB (11-50),FinTech,Alex Thompson,Closed Lost,2026-04-07,2026-04-10,3.0,2026-04-15,2026-04-19,,0.0,False
+L-6175,2026-04-18,Organic Search,Enterprise (200+),HealthTech,Maria Santos,MQL,2026-04-21,,,,,,0.0,False
+L-6176,2026-06-03,Webinar,Mid-Market (51-200),HealthTech,Alex Thompson,MQL,2026-06-04,,,,,,0.0,False
+L-6177,2026-05-26,LinkedIn,Mid-Market (51-200),FinTech,James Chen,Demo Booked,2026-05-27,2026-05-30,3.0,,,,0.0,False
+L-6178,2026-06-01,Paid Ads,Mid-Market (51-200),FinTech,James Chen,Demo Completed,2026-06-02,2026-06-06,4.0,2026-06-09,,,0.0,False
+L-6179,2026-04-23,Organic Search,Mid-Market (51-200),Retail,Alex Thompson,Lead,,,,,,,0.0,False
+L-6180,2026-04-13,Paid Ads,Startup (1-10),Marketing,Alex Thompson,MQL,2026-04-14,,,,,,0.0,False
+L-6181,2026-05-28,Paid Ads,Enterprise (200+),EdTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-6182,2026-05-21,Organic Search,Startup (1-10),EdTech,Alex Thompson,Demo Booked,2026-05-23,2026-06-06,14.0,,,,0.0,False
+L-6183,2026-04-21,Paid Ads,Mid-Market (51-200),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-6184,2026-05-29,Referral,Startup (1-10),HealthTech,Maria Santos,Demo Booked,2026-06-01,2026-06-03,2.0,,,,0.0,False
+L-6185,2026-04-14,LinkedIn,Startup (1-10),EdTech,Maria Santos,MQL,2026-04-15,,,,,,0.0,False
+L-6186,2026-04-15,LinkedIn,SMB (11-50),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-6187,2026-04-21,Organic Search,Mid-Market (51-200),EdTech,Maria Santos,Demo Booked,2026-04-24,2026-05-03,9.0,,,,0.0,False
+L-6188,2026-05-27,Organic Search,Mid-Market (51-200),HealthTech,James Chen,Lead,,,,,,,0.0,False
+L-6189,2026-04-16,LinkedIn,Enterprise (200+),Marketing,Maria Santos,MQL,2026-04-19,,,,,,0.0,False
+L-6190,2026-06-04,Organic Search,SMB (11-50),EdTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-6191,2026-05-15,Paid Ads,SMB (11-50),Logistics,Alex Thompson,MQL,2026-05-17,,,,,,0.0,False
+L-6192,2026-04-09,Referral,SMB (11-50),Marketing,Alex Thompson,MQL,2026-04-12,,,,,,0.0,False
+L-6193,2026-06-15,Paid Ads,Mid-Market (51-200),FinTech,Maria Santos,MQL,2026-06-18,,,,,,0.0,False
+L-6194,2026-05-16,Webinar,SMB (11-50),FinTech,Tom Wilson,MQL,2026-05-18,,,,,,0.0,False
+L-6195,2026-05-08,LinkedIn,Mid-Market (51-200),Marketing,James Chen,MQL,2026-05-09,,,,,,0.0,False
+L-6196,2026-06-26,LinkedIn,Mid-Market (51-200),Retail,Alex Thompson,MQL,2026-06-27,,,,,,0.0,False
+L-6197,2026-06-09,Webinar,Mid-Market (51-200),Logistics,Maria Santos,MQL,2026-06-10,,,,,,0.0,False
+L-6198,2026-04-03,Webinar,Startup (1-10),Logistics,Maria Santos,MQL,2026-04-04,,,,,,0.0,False
+L-6199,2026-06-25,Organic Search,Enterprise (200+),Retail,James Chen,MQL,2026-06-26,,,,,,0.0,False
+L-6200,2026-04-09,Paid Ads,SMB (11-50),FinTech,Maria Santos,Lead,,,,,,,0.0,False
+L-6201,2026-04-11,Cold Outreach,Enterprise (200+),Marketing,Priya Patel,Lead,,,,,,,0.0,False
+L-6202,2026-05-28,Paid Ads,Mid-Market (51-200),EdTech,Priya Patel,Lead,,,,,,,0.0,False
+L-6203,2026-04-30,Cold Outreach,Startup (1-10),HealthTech,Alex Thompson,MQL,2026-05-02,,,,,,0.0,False
+L-6204,2026-05-08,LinkedIn,SMB (11-50),HealthTech,Priya Patel,MQL,2026-05-09,,,,,,0.0,False
+L-6205,2026-05-07,Cold Outreach,SMB (11-50),HealthTech,Priya Patel,Lead,,,,,,,0.0,False
+L-6206,2026-06-03,Paid Ads,Enterprise (200+),FinTech,Alex Thompson,Demo Completed,2026-06-04,2026-06-10,6.0,2026-06-17,,,0.0,False
+L-6207,2026-06-24,Organic Search,Startup (1-10),FinTech,Maria Santos,Lead,,,,,,,0.0,False
+L-6208,2026-04-16,Organic Search,Enterprise (200+),Logistics,Priya Patel,Demo Completed,2026-04-19,2026-05-01,12.0,2026-05-04,,,0.0,False
+L-6209,2026-04-24,Organic Search,Mid-Market (51-200),FinTech,James Chen,MQL,2026-04-27,,,,,,0.0,False
+L-6210,2026-06-17,Paid Ads,Startup (1-10),Retail,Priya Patel,Lead,,,,,,,0.0,False
+L-6211,2026-05-17,Webinar,SMB (11-50),FinTech,James Chen,Lead,,,,,,,0.0,False
+L-6212,2026-06-29,Paid Ads,Mid-Market (51-200),HealthTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-6213,2026-05-31,Paid Ads,Startup (1-10),EdTech,Priya Patel,Demo Completed,2026-06-03,2026-06-13,10.0,2026-06-18,,,0.0,False
+L-6214,2026-05-14,Organic Search,Startup (1-10),Retail,Alex Thompson,Lead,,,,,,,0.0,False
+L-6215,2026-04-11,LinkedIn,Startup (1-10),Logistics,Priya Patel,MQL,2026-04-13,,,,,,0.0,False
+L-6216,2026-04-02,Paid Ads,Startup (1-10),Retail,Tom Wilson,Lead,,,,,,,0.0,False
+L-6217,2026-06-29,Organic Search,Startup (1-10),Retail,Priya Patel,Lead,,,,,,,0.0,False
+L-6218,2026-06-16,Webinar,Mid-Market (51-200),Logistics,Maria Santos,Demo Booked,2026-06-17,2026-06-28,11.0,,,,0.0,False
+L-6219,2026-05-27,LinkedIn,Mid-Market (51-200),Retail,Maria Santos,Lead,,,,,,,0.0,False
+L-6220,2026-04-14,Cold Outreach,Startup (1-10),Marketing,Alex Thompson,Lead,,,,,,,0.0,False
+L-6221,2026-04-06,Organic Search,Startup (1-10),Marketing,James Chen,Lead,,,,,,,0.0,False
+L-6222,2026-05-02,Organic Search,Mid-Market (51-200),Logistics,Alex Thompson,Lead,,,,,,,0.0,False
+L-6223,2026-06-05,Paid Ads,Startup (1-10),EdTech,Priya Patel,Lead,,,,,,,0.0,False
+L-6224,2026-05-14,Paid Ads,Mid-Market (51-200),EdTech,Tom Wilson,Closed Lost,2026-05-16,2026-05-27,11.0,2026-06-02,2026-06-08,,0.0,False
+L-6225,2026-05-04,Webinar,Startup (1-10),Logistics,James Chen,MQL,2026-05-07,,,,,,0.0,False
+L-6226,2026-04-15,Paid Ads,Enterprise (200+),EdTech,Maria Santos,Demo Completed,2026-04-17,2026-05-01,14.0,2026-05-08,,,0.0,False
+L-6227,2026-04-07,Cold Outreach,Enterprise (200+),EdTech,Alex Thompson,MQL,2026-04-08,,,,,,0.0,False
+L-6228,2026-05-03,Referral,Mid-Market (51-200),Retail,James Chen,MQL,2026-05-06,,,,,,0.0,False
+L-6229,2026-04-11,Paid Ads,Startup (1-10),Retail,Maria Santos,MQL,2026-04-12,,,,,,0.0,False
+L-6230,2026-04-06,LinkedIn,SMB (11-50),Marketing,James Chen,Demo Completed,2026-04-08,2026-04-12,4.0,2026-04-15,,,0.0,False
+L-6231,2026-06-19,Organic Search,Enterprise (200+),FinTech,Maria Santos,Demo Booked,2026-06-20,2026-06-26,6.0,,,,0.0,False
+L-6232,2026-04-08,LinkedIn,Startup (1-10),EdTech,Maria Santos,Demo Booked,2026-04-09,2026-04-18,9.0,,,,0.0,False
+L-6233,2026-05-03,Paid Ads,Mid-Market (51-200),EdTech,Tom Wilson,Closed Lost,2026-05-06,2026-05-11,5.0,2026-05-18,2026-05-24,,0.0,False
+L-6234,2026-05-21,Webinar,Enterprise (200+),Marketing,Tom Wilson,Demo Completed,2026-05-23,2026-06-05,13.0,2026-06-06,,,0.0,False
+L-6235,2026-06-07,Paid Ads,Mid-Market (51-200),Retail,James Chen,Lead,,,,,,,0.0,False
+L-6236,2026-06-24,Organic Search,SMB (11-50),FinTech,James Chen,Lead,,,,,,,0.0,False
+L-6237,2026-06-25,Organic Search,SMB (11-50),FinTech,Alex Thompson,MQL,2026-06-28,,,,,,0.0,False
+L-6238,2026-05-10,Organic Search,Mid-Market (51-200),EdTech,Maria Santos,Demo Completed,2026-05-11,2026-05-13,2.0,2026-05-18,,,0.0,False
+L-6239,2026-05-01,Cold Outreach,Mid-Market (51-200),EdTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-6240,2026-06-21,Paid Ads,Enterprise (200+),Marketing,James Chen,Lead,,,,,,,0.0,False
+L-6241,2026-04-25,Paid Ads,Enterprise (200+),Marketing,Tom Wilson,Lead,,,,,,,0.0,False
+L-6242,2026-04-01,Webinar,SMB (11-50),EdTech,Maria Santos,Demo Booked,2026-04-03,2026-04-12,9.0,,,,0.0,False
+L-6243,2026-06-01,Paid Ads,Startup (1-10),HealthTech,James Chen,MQL,2026-06-04,,,,,,0.0,False
+L-6244,2026-06-21,Organic Search,SMB (11-50),EdTech,Alex Thompson,MQL,2026-06-24,,,,,,0.0,False
+L-6245,2026-05-06,Paid Ads,Startup (1-10),Marketing,Priya Patel,MQL,2026-05-08,,,,,,0.0,False
+L-6246,2026-05-08,Organic Search,Startup (1-10),HealthTech,Maria Santos,Lead,,,,,,,0.0,False
+L-6247,2026-05-22,Organic Search,Startup (1-10),HealthTech,Tom Wilson,Lead,,,,,,,0.0,False
+L-6248,2026-06-22,Organic Search,Startup (1-10),EdTech,Alex Thompson,Demo Booked,2026-06-23,2026-06-30,7.0,,,,0.0,False
+L-6249,2026-04-13,Paid Ads,Enterprise (200+),FinTech,James Chen,Lead,,,,,,,0.0,False
+L-6250,2026-04-23,Referral,Enterprise (200+),HealthTech,James Chen,Demo Completed,2026-04-24,2026-04-25,1.0,2026-04-30,,,0.0,False
+L-6251,2026-04-27,Referral,Startup (1-10),Logistics,Tom Wilson,Demo Completed,2026-04-28,2026-05-11,13.0,2026-05-14,,,0.0,False
+L-6252,2026-06-03,Paid Ads,SMB (11-50),Logistics,James Chen,Demo Completed,2026-06-05,2026-06-09,4.0,2026-06-11,,,0.0,False
+L-6253,2026-06-24,Paid Ads,Enterprise (200+),EdTech,Maria Santos,Lead,,,,,,,0.0,False
+L-6254,2026-05-25,Organic Search,Enterprise (200+),FinTech,James Chen,Demo Booked,2026-05-26,2026-06-09,14.0,,,,0.0,False
+L-6255,2026-06-28,Organic Search,Enterprise (200+),Marketing,Priya Patel,Lead,,,,,,,0.0,False
+L-6256,2026-05-16,LinkedIn,Startup (1-10),Logistics,Priya Patel,Demo Completed,2026-05-19,2026-05-24,5.0,2026-05-31,,,0.0,False
+L-6257,2026-05-02,Organic Search,Startup (1-10),FinTech,James Chen,Closed Won,2026-05-05,2026-05-10,5.0,2026-05-15,2026-05-21,2026-06-05,5095.34,False
+L-6258,2026-06-19,LinkedIn,Startup (1-10),Logistics,Maria Santos,Demo Completed,2026-06-20,2026-06-22,2.0,2026-06-27,,,0.0,False
+L-6259,2026-05-24,Cold Outreach,SMB (11-50),HealthTech,Alex Thompson,Lead,,,,,,,0.0,False
+L-6260,2026-04-15,LinkedIn,Enterprise (200+),EdTech,Priya Patel,Lead,,,,,,,0.0,False
+L-6261,2026-04-27,Paid Ads,Mid-Market (51-200),Retail,Priya Patel,MQL,2026-04-30,,,,,,0.0,False
+L-6262,2026-06-10,Paid Ads,Startup (1-10),HealthTech,Tom Wilson,Demo Completed,2026-06-12,2026-06-18,6.0,2026-06-19,,,0.0,False
+L-6263,2026-04-15,Cold Outreach,Mid-Market (51-200),Marketing,Tom Wilson,Closed Lost,2026-04-17,2026-04-21,4.0,2026-04-23,2026-04-26,,0.0,False
+L-6264,2026-06-12,Organic Search,Enterprise (200+),Retail,Priya Patel,MQL,2026-06-14,,,,,,0.0,False
+L-6265,2026-06-25,Organic Search,Startup (1-10),HealthTech,Priya Patel,MQL,2026-06-27,,,,,,0.0,False
+L-6266,2026-04-27,Referral,SMB (11-50),FinTech,Alex Thompson,Demo Booked,2026-04-30,2026-05-08,8.0,,,,0.0,False
+L-6267,2026-05-14,Organic Search,Startup (1-10),FinTech,James Chen,MQL,2026-05-16,,,,,,0.0,False
+L-6268,2026-05-08,Referral,Mid-Market (51-200),Marketing,Alex Thompson,Closed Won,2026-05-10,2026-05-21,11.0,2026-05-22,2026-05-26,2026-06-03,47077.51,False
+L-6269,2026-06-11,Paid Ads,SMB (11-50),EdTech,James Chen,Lead,,,,,,,0.0,False
+L-6270,2026-04-09,Organic Search,Enterprise (200+),Logistics,Priya Patel,Demo Booked,2026-04-12,2026-04-24,12.0,,,,0.0,False
+L-6271,2026-05-06,Organic Search,Mid-Market (51-200),Marketing,James Chen,Demo Completed,2026-05-08,2026-05-21,13.0,2026-05-24,,,0.0,False
+L-6272,2026-04-30,Paid Ads,SMB (11-50),FinTech,James Chen,Lead,,,,,,,0.0,False
+L-6273,2026-05-24,LinkedIn,Enterprise (200+),Logistics,Tom Wilson,Lead,,,,,,,0.0,False
+L-6274,2026-04-04,LinkedIn,Startup (1-10),Retail,James Chen,Closed Lost,2026-04-05,2026-04-15,10.0,2026-04-20,2026-04-22,,0.0,False
+L-6275,2026-06-10,Paid Ads,Enterprise (200+),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-6276,2026-06-15,Referral,Mid-Market (51-200),Retail,Priya Patel,Demo Completed,2026-06-18,2026-06-23,5.0,2026-06-29,,,0.0,False
+L-6277,2026-06-03,LinkedIn,Enterprise (200+),Logistics,Maria Santos,MQL,2026-06-04,,,,,,0.0,False
+L-6278,2026-04-05,Organic Search,Enterprise (200+),Logistics,Priya Patel,Lead,,,,,,,0.0,False
+L-6279,2026-06-27,Referral,SMB (11-50),Logistics,Tom Wilson,Lead,,,,,,,0.0,False
+L-6280,2026-04-22,Cold Outreach,SMB (11-50),Marketing,Alex Thompson,Lead,,,,,,,0.0,False
+L-6281,2026-04-21,LinkedIn,SMB (11-50),Retail,James Chen,Lead,,,,,,,0.0,False
+L-6282,2026-06-26,Organic Search,SMB (11-50),HealthTech,Maria Santos,MQL,2026-06-28,,,,,,0.0,False
+L-6283,2026-06-07,Referral,Startup (1-10),HealthTech,James Chen,Lead,,,,,,,0.0,False
+L-6284,2026-05-23,Webinar,Startup (1-10),Retail,Tom Wilson,Lead,,,,,,,0.0,False
+L-6285,2026-06-05,Referral,SMB (11-50),HealthTech,Priya Patel,Lead,,,,,,,0.0,False
+L-6286,2026-06-10,LinkedIn,Startup (1-10),HealthTech,James Chen,Demo Completed,2026-06-11,2026-06-23,12.0,2026-06-27,,,0.0,False
+L-6287,2026-04-26,Paid Ads,SMB (11-50),Marketing,Maria Santos,MQL,2026-04-27,,,,,,0.0,False
+L-6288,2026-06-05,Referral,Startup (1-10),Logistics,Tom Wilson,Lead,,,,,,,0.0,False
+L-6289,2026-06-14,Referral,Startup (1-10),Retail,Maria Santos,Demo Booked,2026-06-17,2026-06-24,7.0,,,,0.0,False
+L-6290,2026-04-25,LinkedIn,Mid-Market (51-200),EdTech,James Chen,Lead,,,,,,,0.0,False
+L-6291,2026-06-04,Organic Search,Startup (1-10),HealthTech,Maria Santos,Demo Booked,2026-06-07,2026-06-15,8.0,,,,0.0,False
+L-6292,2026-05-31,Paid Ads,Mid-Market (51-200),FinTech,James Chen,MQL,2026-06-02,,,,,,0.0,False
+L-6293,2026-05-11,Organic Search,Startup (1-10),Marketing,Tom Wilson,Demo Booked,2026-05-14,2026-05-19,5.0,,,,0.0,False
+L-6294,2026-05-23,Organic Search,Enterprise (200+),FinTech,James Chen,Demo Completed,2026-05-24,2026-06-02,9.0,2026-06-03,,,0.0,False
+L-6295,2026-05-31,Paid Ads,Enterprise (200+),EdTech,Alex Thompson,Demo Booked,2026-06-01,2026-06-10,9.0,,,,0.0,False
+L-6296,2026-06-23,Paid Ads,Startup (1-10),Marketing,James Chen,MQL,2026-06-26,,,,,,0.0,False
+L-6297,2026-05-17,Organic Search,Startup (1-10),Retail,Priya Patel,MQL,2026-05-20,,,,,,0.0,False
+L-6298,2026-05-23,Paid Ads,Startup (1-10),Retail,Maria Santos,Demo Booked,2026-05-25,2026-06-03,9.0,,,,0.0,False
+L-6299,2026-06-12,LinkedIn,Enterprise (200+),HealthTech,Priya Patel,Lead,,,,,,,0.0,False
+L-6300,2026-06-12,LinkedIn,Startup (1-10),HealthTech,Priya Patel,Lead,,,,,,,0.0,False
