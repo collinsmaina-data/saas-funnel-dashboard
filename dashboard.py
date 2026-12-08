@@ -95,4 +95,173 @@ k5.metric("Avg deal size", f"${avg_deal:,.0f}")
 st.divider()
 
 # ── Funnel ──
-# Count how many leads reached each stage (based on the date
+# Count how many leads reached each stage (based on the date columns)
+stage_counts = pd.DataFrame({
+    "stage": ["Leads", "MQL", "Demo Booked", "Demo Completed", "Trial", "Won"],
+    "count": [
+        total_leads,
+        f["mql_date"].notna().sum(),
+        f["demo_booked_date"].notna().sum(),
+        f["demo_completed_date"].notna().sum(),
+        f["trial_start_date"].notna().sum(),
+        won,
+    ],
+})
+
+# Step conversion = this stage divided by the previous stage
+stage_counts["step_conv_%"] = (
+    stage_counts["count"] / stage_counts["count"].shift(1) * 100
+).round(1)
+
+# ── Key findings ──
+# Work out the win rate and lead volume for each source
+src = f.groupby("lead_source").agg(leads=("lead_id", "count"), won=("won", "sum"))
+src["rate"] = src["won"] / src["leads"] * 100
+
+# Pick the best converting source and the biggest source by volume
+best_src = src["rate"].idxmax()
+top_src = src["leads"].idxmax()
+
+# Find the funnel step with the lowest conversion rate
+steps = stage_counts.dropna(subset=["step_conv_%"])
+worst = steps.loc[steps["step_conv_%"].idxmin()]
+prev_stage = stage_counts.loc[worst.name - 1, "stage"]
+
+# Write the findings as three bullet points (they update with the filters)
+st.subheader("Key findings")
+st.markdown(
+    f"- **{best_src}** converts best: {src.loc[best_src, 'rate']:.1f}% of its leads become customers.\n"
+    f"- **{top_src}** brings the most leads ({src.loc[top_src, 'leads']:,}) "
+    f"and converts at {src.loc[top_src, 'rate']:.1f}%.\n"
+    f"- The weakest funnel step is **{prev_stage} → {worst['stage']}**: "
+    f"only {worst['step_conv_%']:.1f}% move on."
+)
+st.divider()
+
+# Draw the funnel chart and show the step conversion table beside it
+left, right = st.columns([3, 2])
+
+with left:
+    st.subheader("Funnel")
+    fig_funnel = go.Figure(go.Funnel(
+        y=stage_counts["stage"],
+        x=stage_counts["count"],
+        textinfo="value+percent previous",
+    ))
+    fig_funnel.update_layout(margin=dict(l=0, r=0, t=10, b=10), height=420)
+    st.plotly_chart(fig_funnel, width="stretch")
+
+with right:
+    st.subheader("Step conversion")
+    display = stage_counts.copy()
+    display["step_conv_%"] = display["step_conv_%"].map(
+        lambda v: "-" if pd.isna(v) else f"{v:.1f}")
+    st.dataframe(display, hide_index=True, width="stretch")
+    st.caption("Won includes customers who later churned "
+               f"({churned} in this selection).")
+
+st.divider()
+
+# ── Lead source performance ──
+st.subheader("Lead source performance")
+
+# Build one row per source: leads, wins, win rate and revenue
+by_source = (
+    f.groupby("lead_source")
+    .agg(leads=("lead_id", "count"),
+         won=("won", "sum"),
+         revenue=("deal_value", "sum"))
+    .reset_index()
+)
+by_source["win_rate_%"] = (by_source["won"] / by_source["leads"] * 100).round(1)
+by_source = by_source.sort_values("leads", ascending=False)
+
+# Show lead volume, win rate and revenue side by side
+c1, c2, c3 = st.columns(3)
+
+with c1:
+    fig = px.bar(by_source, x="lead_source", y="leads", title="Leads by source")
+    fig.update_layout(xaxis_title=None, height=350)
+    st.plotly_chart(fig, width="stretch")
+
+with c2:
+    fig = px.bar(by_source.sort_values("win_rate_%", ascending=False),
+                 x="lead_source", y="win_rate_%", title="Lead → Won rate (%)")
+    fig.update_layout(xaxis_title=None, height=350)
+    st.plotly_chart(fig, width="stretch")
+
+with c3:
+    fig = px.bar(by_source.sort_values("revenue", ascending=False),
+                 x="lead_source", y="revenue", title="Revenue by source ($)")
+    fig.update_layout(xaxis_title=None, height=350)
+    st.plotly_chart(fig, width="stretch")
+
+st.divider()
+
+# ── Company size and sales rep ──
+c4, c5 = st.columns(2)
+
+# Win rate and average deal size by company size
+with c4:
+    st.subheader("By company size")
+    by_size = (
+        f.groupby("company_size")
+        .agg(leads=("lead_id", "count"), won=("won", "sum"),
+             avg_deal=("deal_value", lambda s: s[s > 0].mean()))
+        .reset_index()
+    )
+    by_size["win_rate_%"] = (by_size["won"] / by_size["leads"] * 100).round(1)
+    fig = px.bar(by_size, x="company_size", y="win_rate_%",
+                 hover_data=["leads", "won", "avg_deal"],
+                 title="Lead → Won rate (%) by company size")
+    fig.update_layout(xaxis_title=None, height=350)
+    st.plotly_chart(fig, width="stretch")
+
+# Revenue and win rate for each sales rep
+with c5:
+    st.subheader("By sales rep")
+    by_rep = (
+        f.groupby("sales_rep")
+        .agg(leads=("lead_id", "count"), won=("won", "sum"),
+             revenue=("deal_value", "sum"))
+        .reset_index()
+    )
+    by_rep["win_rate_%"] = (by_rep["won"] / by_rep["leads"] * 100).round(1)
+    fig = px.bar(by_rep.sort_values("revenue", ascending=False),
+                 x="sales_rep", y="revenue", hover_data=["leads", "won", "win_rate_%"],
+                 title="Revenue by sales rep ($)")
+    fig.update_layout(xaxis_title=None, height=350)
+    st.plotly_chart(fig, width="stretch")
+
+st.divider()
+
+# ── Trend and speed to demo ──
+c6, c7 = st.columns(2)
+
+# Leads created and deals won per month
+with c6:
+    st.subheader("Monthly trend")
+    monthly = (
+        f.groupby("created_month")
+        .agg(leads=("lead_id", "count"), won=("won", "sum"))
+        .reset_index()
+    )
+    fig = px.line(monthly, x="created_month", y=["leads", "won"], markers=True,
+                  title="Leads created vs deals won (by creation month)")
+    fig.update_layout(xaxis_title=None, yaxis_title=None, height=350)
+    st.plotly_chart(fig, width="stretch")
+
+# Distribution of days between MQL and demo booking
+with c7:
+    st.subheader("Speed to demo")
+    speed = f["days_mql_to_demo_booked"].dropna()
+    fig = px.histogram(speed, nbins=15, title="Days from MQL to demo booking")
+    fig.update_layout(xaxis_title="Days", yaxis_title="Leads",
+                      showlegend=False, height=350)
+    st.plotly_chart(fig, width="stretch")
+    st.caption(f"Median: {speed.median():.0f} days | Mean: {speed.mean():.1f} days")
+
+# ── Raw data ──
+# Let the user inspect the filtered rows
+with st.expander("View filtered data"):
+    st.dataframe(f.drop(columns=["created_month"]), width="stretch")
